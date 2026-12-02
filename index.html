@@ -10,21 +10,30 @@
 <body data-page="title_index">
 
   <header class="top">
-    <a class="brand" href="index.html">CanoMind</a>
-    <nav class="menu">
-      <a href="index.html#indir" data-i18n="nav_download">İndir</a>
-      <a href="sss.html" data-i18n="nav_faq">SSS</a>
-      <a href="gizlilik.html" data-i18n="nav_privacy">Gizlilik Politikası</a>
-      <a href="kosullar.html" data-i18n="nav_terms">Hüküm ve Kullanım Koşulları</a>
-      <a href="hakkinda.html" data-i18n="nav_about">Hakkında</a>
-      <button id="lang-toggle" class="lang" type="button">EN</button>
-    </nav>
+    <div class="wrap">
+      <a class="brand" href="index.html">CanoMind</a>
+      <nav class="menu">
+        <a href="index.html#indir" data-i18n="nav_download">İndir</a>
+        <a href="sss.html" data-i18n="nav_faq">SSS</a>
+        <a href="gizlilik.html" data-i18n="nav_privacy">Gizlilik Politikası</a>
+        <a href="kosullar.html" data-i18n="nav_terms">Hüküm ve Kullanım Koşulları</a>
+        <a href="hakkinda.html" data-i18n="nav_about">Hakkında</a>
+        <select id="lang-select" class="lang" aria-label="Language">
+          <option value="tr">Türkçe</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="zh">中文</option>
+        </select>
+      </nav>
+    </div>
   </header>
 
   <main>
     <section class="hero">
       <h1 data-i18n="hero_title">Fikirlerinizi diyagrama dönüştürün.</h1>
-      <p class="lead" data-i18n="hero_sub">Akış şemaları, zihin haritaları ve Gantt planları tek bir masaüstü uygulamada. İnternet gerektirmez.</p>
+      <p class="lead" data-i18n="hero_sub">Akış şemaları, zihin haritaları, notlar ve Gantt planları tek bir masaüstü uygulamada. Varsayılan olarak çevrimdışı çalışır.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#indir" data-i18n="hero_cta">İndir</a>
         <a class="btn btn-gh" href="https://github.com/canomorph/canomind" target="_blank" rel="noopener">
@@ -32,9 +41,6 @@
           <span data-i18n="btn_github">GitHub'da görüntüle</span>
         </a>
       </div>
-      <figure class="hero-shot">
-        <img src="assets/screenshots/opening.png" alt="CanoMind açılış ekranı" loading="eager">
-      </figure>
     </section>
 
     <section class="features">
@@ -54,25 +60,85 @@
 
     <section class="shots">
       <h2 data-i18n="shots_title">Ekran görüntüleri</h2>
-      <h3 class="shots-sub" data-i18n="shots_diagram">Diyagramlar</h3>
-      <div class="shots-grid">
+
+      <div class="feature-row">
+        <figure><img src="assets/screenshots/opening.png" alt="CanoMind açılış ekranı" loading="lazy"></figure>
+        <div class="feature-text">
+          <h3 data-i18n="s1_t">Açılış ekranı</h3>
+          <p data-i18n="s1_d">Uygulama açıldığında yeni bir diyagram başlatabilir veya mevcut çalışmalarınıza hızla dönebilirsiniz. Başlangıç ekranı sade tutulmuştur, böylece düşünmeye odaklanabilirsiniz.</p>
+        </div>
+      </div>
+
+      <div class="feature-row reverse">
         <figure><img src="assets/screenshots/drawing.png" alt="Akış şeması çizimi" loading="lazy"></figure>
+        <div class="feature-text">
+          <h3 data-i18n="s2_t">Akış şeması tasarımı</h3>
+          <p data-i18n="s2_d">Visio tarzı şekilleri sürükleyip bırakarak süreçlerinizi adım adım çizin. Bağlayıcılar, şekiller arasındaki ilişkileri net gösterir ve tek hareketle yeniden konumlandırabilirsiniz. Karmaşık iş akışlarını bile okunabilir bir düzende tutabilirsiniz.</p>
+        </div>
+      </div>
+
+      <div class="feature-row">
         <figure><img src="assets/screenshots/mind-map.png" alt="Zihin haritası" loading="lazy"></figure>
+        <div class="feature-text">
+          <h3 data-i18n="s3_t">Zihin haritaları</h3>
+          <p data-i18n="s3_d">Ana fikrinizi merkeze yerleştirin ve düşüncelerinizi dallar hâlinde genişletin. Her dal, bağlı alt konularıyla birlikte kolayca düzenlenebilir. Beyin fırtınası ve not alma için idealdir.</p>
+        </div>
+      </div>
+
+      <div class="feature-row reverse">
         <figure><img src="assets/screenshots/gant-chart.png" alt="Gantt şeması" loading="lazy"></figure>
+        <div class="feature-text">
+          <h3 data-i18n="s4_t">Gantt planları</h3>
+          <p data-i18n="s4_d">Projenizdeki görevleri başlangıç ve bitiş tarihleriyle birlikte zaman çizelgesi üzerinde görün. Görevler arasındaki bağımlılıkları tanımlayarak hangi işin hangisine bağlı olduğunu takip edin.</p>
+        </div>
+      </div>
+
+      <div class="feature-row">
         <figure><img src="assets/screenshots/timeline-template.png" alt="Zaman çizelgesi şablonu" loading="lazy"></figure>
+        <div class="feature-text">
+          <h3 data-i18n="s5_t">Zaman çizelgesi şablonları</h3>
+          <p data-i18n="s5_d">Hazır şablonlarla planlamaya hızlıca başlayın. Şablonu kendi görevlerinize, tarihlerinize ve renklerinize göre uyarlayabilirsiniz. Tekrar eden projelerde şablonları yeniden kullanmak zaman kazandırır.</p>
+        </div>
       </div>
 
-      <h3 class="shots-sub" data-i18n="shots_themes">Temalar</h3>
-      <div class="shots-grid">
+      <div class="feature-row reverse">
         <figure><img src="assets/screenshots/white-ui.png" alt="Açık tema arayüzü" loading="lazy"></figure>
-        <figure><img src="assets/screenshots/sepia-ui.png" alt="Sepya tema arayüzü" loading="lazy"></figure>
-        <figure><img src="assets/screenshots/black-ui.png" alt="Koyu tema arayüzü" loading="lazy"></figure>
-        <figure><img src="assets/screenshots/themes.png" alt="Tema seçenekleri" loading="lazy"></figure>
+        <div class="feature-text">
+          <h3 data-i18n="s6_t">Açık tema</h3>
+          <p data-i18n="s6_d">Gün ışığında çalışmayı tercih edenler için açık tema sayfayı ferah gösterir. Metinler ve şekiller yüksek kontrastla okunur, böylece diyagramlarınızın ayrıntılarını kaçırmazsınız.</p>
+        </div>
       </div>
 
-      <h3 class="shots-sub" data-i18n="shots_files">Dosya işlemleri</h3>
-      <div class="shots-grid shots-two">
+      <div class="feature-row">
+        <figure><img src="assets/screenshots/sepia-ui.png" alt="Sepya tema arayüzü" loading="lazy"></figure>
+        <div class="feature-text">
+          <h3 data-i18n="s7_t">Sepya tema</h3>
+          <p data-i18n="s7_d">Sıcak tonlu sepya teması, uzun okuma ve yazma oturumlarında göz yorgunluğunu azaltmaya yardımcı olur. Kâğıt hissi veren renk paleti, notlarınızı ve taslaklarınızı sakin bir ortamda hazırlamanızı sağlar.</p>
+        </div>
+      </div>
+
+      <div class="feature-row reverse">
+        <figure><img src="assets/screenshots/black-ui.png" alt="Koyu tema arayüzü" loading="lazy"></figure>
+        <div class="feature-text">
+          <h3 data-i18n="s8_t">Koyu tema</h3>
+          <p data-i18n="s8_d">Düşük ışıklı ortamlarda çalışmak için tasarlanmış koyu tema, arayüzün parlaklığını yumuşatır. Diyagram renkleri koyu zeminde net görünür ve gece kullanımında dikkat dağıtmaz.</p>
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <figure><img src="assets/screenshots/themes.png" alt="Tema seçenekleri" loading="lazy"></figure>
+        <div class="feature-text">
+          <h3 data-i18n="s9_t">Tema seçenekleri</h3>
+          <p data-i18n="s9_d">Açık, koyu ve sepya temalar arasında dilediğiniz zaman geçiş yapabilirsiniz. Tema seçimi, çalışma tarzınıza ve ortamınıza göre arayüzü kişiselleştirmenizi sağlar.</p>
+        </div>
+      </div>
+
+      <div class="feature-row reverse">
         <figure><img src="assets/screenshots/save-as.png" alt="Farklı kaydet penceresi" loading="lazy"></figure>
+        <div class="feature-text">
+          <h3 data-i18n="s10_t">Farklı kaydet</h3>
+          <p data-i18n="s10_d">Çalışmanızı istediğiniz konuma ve biçimde kaydedin. Farklı kaydet penceresi, dosya adını ve hedef klasörü seçmenizi sağlar. Hazırladığınız diyagramları ve belgeleri kolayca paylaşabilirsiniz.</p>
+        </div>
       </div>
     </section>
 
@@ -107,14 +173,17 @@
   </main>
 
   <footer class="foot">
-    <span data-i18n="footer_rights">© 2026 CanoMind. Tüm hakları saklıdır.</span>
-    <span class="foot-links">
-      <a href="kosullar.html" data-i18n="nav_terms">Hüküm ve Kullanım Koşulları</a>
-      <a href="gizlilik.html" data-i18n="nav_privacy">Gizlilik Politikası</a>
-      <a href="hakkinda.html" data-i18n="nav_about">Hakkında</a>
-    </span>
+    <div class="wrap">
+      <span data-i18n="footer_rights">© 2026 Canomorph Creative. CanoMind, MIT lisansı ile yayınlanmaktadır.</span>
+      <span class="foot-links">
+        <a href="kosullar.html" data-i18n="nav_terms">Hüküm ve Kullanım Koşulları</a>
+        <a href="gizlilik.html" data-i18n="nav_privacy">Gizlilik Politikası</a>
+        <a href="hakkinda.html" data-i18n="nav_about">Hakkında</a>
+      </span>
+    </div>
   </footer>
 
+  <div id="google_translate_element"></div>
   <script src="assets/i18n.js"></script>
 </body>
 </html>

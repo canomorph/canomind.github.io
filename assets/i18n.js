@@ -31,9 +31,26 @@ const T = {
     f3_d: "Görevleri, süreleri ve bağımlılıkları tek ekranda takip edin.",
 
     shots_title: "Ekran görüntüleri",
-    shots_diagram: "Diyagramlar",
-    shots_themes: "Temalar",
-    shots_files: "Dosya işlemleri",
+    s1_t: "Açılış ekranı",
+    s1_d: "Uygulama açıldığında yeni bir diyagram başlatabilir veya mevcut çalışmalarınıza hızla dönebilirsiniz. Başlangıç ekranı sade tutulmuştur, böylece düşünmeye odaklanabilirsiniz.",
+    s2_t: "Akış şeması tasarımı",
+    s2_d: "Visio tarzı şekilleri sürükleyip bırakarak süreçlerinizi adım adım çizin. Bağlayıcılar, şekiller arasındaki ilişkileri net gösterir ve tek hareketle yeniden konumlandırabilirsiniz. Karmaşık iş akışlarını bile okunabilir bir düzende tutabilirsiniz.",
+    s3_t: "Zihin haritaları",
+    s3_d: "Ana fikrinizi merkeze yerleştirin ve düşüncelerinizi dallar hâlinde genişletin. Her dal, bağlı alt konularıyla birlikte kolayca düzenlenebilir. Beyin fırtınası ve not alma için idealdir.",
+    s4_t: "Gantt planları",
+    s4_d: "Projenizdeki görevleri başlangıç ve bitiş tarihleriyle birlikte zaman çizelgesi üzerinde görün. Görevler arasındaki bağımlılıkları tanımlayarak hangi işin hangisine bağlı olduğunu takip edin.",
+    s5_t: "Zaman çizelgesi şablonları",
+    s5_d: "Hazır şablonlarla planlamaya hızlıca başlayın. Şablonu kendi görevlerinize, tarihlerinize ve renklerinize göre uyarlayabilirsiniz. Tekrar eden projelerde şablonları yeniden kullanmak zaman kazandırır.",
+    s6_t: "Açık tema",
+    s6_d: "Gün ışığında çalışmayı tercih edenler için açık tema sayfayı ferah gösterir. Metinler ve şekiller yüksek kontrastla okunur, böylece diyagramlarınızın ayrıntılarını kaçırmazsınız.",
+    s7_t: "Sepya tema",
+    s7_d: "Sıcak tonlu sepya teması, uzun okuma ve yazma oturumlarında göz yorgunluğunu azaltmaya yardımcı olur. Kâğıt hissi veren renk paleti, notlarınızı ve taslaklarınızı sakin bir ortamda hazırlamanızı sağlar.",
+    s8_t: "Koyu tema",
+    s8_d: "Düşük ışıklı ortamlarda çalışmak için tasarlanmış koyu tema, arayüzün parlaklığını yumuşatır. Diyagram renkleri koyu zeminde net görünür ve gece kullanımında dikkat dağıtmaz.",
+    s9_t: "Tema seçenekleri",
+    s9_d: "Açık, koyu ve sepya temalar arasında dilediğiniz zaman geçiş yapabilirsiniz. Tema seçimi, çalışma tarzınıza ve ortamınıza göre arayüzü kişiselleştirmenizi sağlar.",
+    s10_t: "Farklı kaydet",
+    s10_d: "Çalışmanızı istediğiniz konuma ve biçimde kaydedin. Farklı kaydet penceresi, dosya adını ve hedef klasörü seçmenizi sağlar. Hazırladığınız diyagramları ve belgeleri kolayca paylaşabilirsiniz.",
 
     platforms_title: "Desteklenen işletim sistemleri ve gereksinimler",
     plat_win: "Windows",
@@ -105,7 +122,7 @@ const T = {
 
       <h2>4. Web sitesi</h2>
       <p>Bu tanıtım sitesi statik sayfalardan oluşur. Site, geliştirici tarafından kişisel veri toplamaya yönelik bir form, hesap sistemi veya reklam içermez. Site, GitHub Pages altyapısı üzerinde barındırılmaktadır. GitHub, sunucu günlüklerinde IP adresi gibi teknik verileri kendi gizlilik politikası çerçevesinde işleyebilir. Bu konuda ayrıntılı bilgi için GitHub'ın gizlilik politikasına bakabilirsiniz.</p>
-      <p>[Web sitesinde analitik, reklam veya çerez aracı kullanılıyorsa burada belirtin. Kullanılmıyorsa bu cümleyi bırakın: "Bu sitede analitik, reklam veya izleme çerezi kullanılmamaktadır."]</p>
+      <p>Sitede dil seçeneklerinden Español, Deutsch, Français veya 中文 seçtiğinizde sayfa metinleri, Google tarafından sağlanan Google Çeviri hizmeti ile otomatik olarak çevrilir. Bu durumda sayfadaki metinler Google'a iletilir ve tercihinizi hatırlamak için tarayıcınızda "googtrans" adlı işlevsel bir çerez oluşturulur. Bu veri işleme Google'ın gizlilik politikasına tabidir. Bu sitede analitik, reklam veya izleme amaçlı çerez kullanılmamaktadır. Türkçe ve English seçeneklerinde Google ile herhangi bir bağlantı kurulmaz.</p>
 
       <h2>5. Veri paylaşımı ve üçüncü taraflar</h2>
       <p>Geliştirici, kullanıcılara ait herhangi bir veriyi satmaz, kiralamaz veya pazarlama amacıyla üçüncü kişilerle paylaşmaz. Yasal bir yükümlülük, mahkeme kararı veya resmi makam talebi olması durumunda yalnızca bu talebin gerektirdiği ölçüde bilgi paylaşılabilir.</p>
@@ -227,9 +244,26 @@ const T = {
     f3_d: "Track tasks, durations and dependencies on one screen.",
 
     shots_title: "Screenshots",
-    shots_diagram: "Diagrams",
-    shots_themes: "Themes",
-    shots_files: "File operations",
+    s1_t: "Opening screen",
+    s1_d: "When the app opens, you can start a new diagram or quickly return to your current work. The start screen is kept simple so you can focus on thinking.",
+    s2_t: "Flowchart design",
+    s2_d: "Draw your processes step by step by dragging and dropping Visio-style shapes. Connectors show the relationships between shapes clearly, and you can reposition them with a single move. Even complex workflows stay readable.",
+    s3_t: "Mind maps",
+    s3_d: "Place your main idea at the center and expand your thoughts into branches. Each branch, with its sub-topics, can be easily reorganized. Ideal for brainstorming and note-taking.",
+    s4_t: "Gantt charts",
+    s4_d: "See your project tasks on a timeline with their start and end dates. Define dependencies between tasks to track which work depends on which. Control your plans on one screen.",
+    s5_t: "Timeline templates",
+    s5_d: "Start planning quickly with ready-made templates. Adapt the template to your own tasks, dates and colors. Reusing templates for recurring projects saves time.",
+    s6_t: "Light theme",
+    s6_d: "For those who prefer working in daylight, the light theme keeps the page bright and airy. Text and shapes are read with high contrast, so you do not miss the details of your diagrams.",
+    s7_t: "Sepia theme",
+    s7_d: "The warm sepia theme helps reduce eye strain during long reading and writing sessions. Its paper-like color palette lets you prepare notes and drafts in a calm environment.",
+    s8_t: "Dark theme",
+    s8_d: "Designed for working in low-light environments, the dark theme softens the brightness of the interface. Diagram colors remain clear on a dark background and do not distract at night.",
+    s9_t: "Theme options",
+    s9_d: "Switch between light, dark and sepia themes whenever you like. Choosing a theme lets you personalize the interface to your working style and environment.",
+    s10_t: "Save as",
+    s10_d: "Save your work to the location and format you want. The Save As window lets you choose the file name and target folder. You can easily share the diagrams and documents you prepare.",
 
     platforms_title: "Supported operating systems and requirements",
     plat_win: "Windows",
@@ -301,7 +335,7 @@ const T = {
 
       <h2>4. Website</h2>
       <p>This promotional website consists of static pages. It does not contain forms that collect personal data, accounts or advertising. The site is hosted on GitHub Pages. GitHub may process technical data such as IP addresses in its server logs under its own privacy policy, which you can review on GitHub's website.</p>
-      <p>[If analytics, advertising or cookie tools are added to the website, describe them here. Otherwise, keep this sentence: "This website does not use analytics, advertising or tracking cookies."]</p>
+      <p>When you select Español, Deutsch, Français or 中文 on this site, page text is automatically translated by Google Translate. In that case, the text on the page is sent to Google, and a functional cookie named "googtrans" is set in your browser to remember your choice. This processing is subject to Google's privacy policy. This website does not use analytics, advertising or tracking cookies. Selecting Türkçe or English does not establish any connection with Google.</p>
 
       <h2>5. Sharing and third parties</h2>
       <p>The developer does not sell, rent or share any user data with third parties for marketing purposes. Information may be disclosed only to the extent required by a legal obligation, a court order or an official authority request.</p>
@@ -398,8 +432,14 @@ const T = {
 };
 
 (function () {
+  // Dil listesi. tr ve en: site içi metinler (elle yazıldı).
+  // es, de, fr, zh: sayfa, Google Çeviri ile otomatik çevrilir (Türkçe kaynaktan).
+  const OWN = ["tr", "en"];
+  const AUTO = { es: "es", de: "de", fr: "fr", zh: "zh-CN" };
+  const SOURCE = "tr";
+
   let lang = localStorage.getItem("cm-lang");
-  if (lang !== "tr" && lang !== "en") {
+  if (!OWN.includes(lang) && !(lang in AUTO)) {
     lang = (navigator.language || "").toLowerCase().startsWith("tr") ? "tr" : "en";
   }
 
@@ -416,19 +456,39 @@ const T = {
     });
     const page = document.body.dataset.page;
     if (page && d[page]) document.title = d[page];
-    document.querySelectorAll("#lang-toggle").forEach(b => {
-      b.textContent = l === "tr" ? "EN" : "TR";
-      b.setAttribute("aria-label", l === "tr" ? "Switch to English" : "Türkçe'ye geç");
-    });
-    localStorage.setItem("cm-lang", l);
   }
 
-  apply(lang);
+  function setGoogCookie(value) {
+    const expires = value ? "" : "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+    document.cookie = "googtrans=" + value + expires + "; path=/";
+  }
 
-  document.querySelectorAll("#lang-toggle").forEach(b => {
-    b.addEventListener("click", () => {
-      lang = lang === "tr" ? "en" : "tr";
-      apply(lang);
+  // Çeviri açıksa: Google Çeviri'yi yükle, kaynak dil Türkçe.
+  if (lang in AUTO) {
+    apply(SOURCE);
+    setGoogCookie("/" + SOURCE + "/" + AUTO[lang]);
+    window.googleTranslateElementInit = function () {
+      new google.translate.TranslateElement({
+        pageLanguage: SOURCE,
+        includedLanguages: "tr,en,es,de,fr,zh-CN",
+        autoDisplay: false
+      }, "google_translate_element");
+    };
+    const s = document.createElement("script");
+    s.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+    document.body.appendChild(s);
+  } else {
+    apply(lang);
+    setGoogCookie("");
+  }
+
+  // Seçici: değişince tercihi kaydet ve sayfayı yenile (çeviri durumu temiz başlasın).
+  const sel = document.getElementById("lang-select");
+  if (sel) {
+    sel.value = lang;
+    sel.addEventListener("change", () => {
+      localStorage.setItem("cm-lang", sel.value);
+      location.reload();
     });
-  });
+  }
 })();

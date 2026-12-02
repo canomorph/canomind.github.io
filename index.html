@@ -164,10 +164,66 @@
     <section id="indir" class="download">
       <h2 data-i18n="download_title">Hemen indirin</h2>
       <p data-i18n="download_sub">Tüm sürümler ve sürüm notları GitHub'da yayınlanır.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://github.com/canomorph/canomind/releases/latest" target="_blank" rel="noopener" data-i18n="dl_win">Windows için indir</a>
         <a class="btn btn-primary" href="https://github.com/canomorph/canomind/releases/latest" target="_blank" rel="noopener" data-i18n="dl_mac">macOS için indir</a>
-        <a class="btn btn-primary" href="https://github.com/canomorph/canomind/releases/latest" target="_blank" rel="noopener" data-i18n="dl_linux">Linux için indir</a>
+      <div class="dl-grid">
+
+        <div class="dl-card">
+          <h3 data-i18n="plat_win">Windows</h3>
+          <a class="btn btn-primary" href="https://github.com/canomorph/canomind/releases/latest" target="_blank" rel="noopener" data-i18n="dl_win">Windows için indir</a>
+          <div class="stores">
+          <a class="store" hidden data-url="" href="#">
+            <span class="store-label" data-i18n="store_label">Mağazadan indir</span>
+            <span class="store-name">Microsoft Store</span>
+          </a>
+          </div>
+        </div>
+
+        <div class="dl-card">
+          <h3 data-i18n="plat_mac">macOS</h3>
+          <a class="btn btn-primary" href="https://github.com/canomorph/canomind/releases/latest" target="_blank" rel="noopener" data-i18n="dl_mac">macOS için indir</a>
+          <div class="stores">
+          <a class="store" hidden data-url="" href="#">
+            <span class="store-label" data-i18n="store_label">Mağazadan indir</span>
+            <span class="store-name">Mac App Store</span>
+          </a>
+          </div>
+        </div>
+
+        <div class="dl-card">
+          <h3 data-i18n="plat_linux">Linux</h3>
+          <a class="btn btn-primary" href="https://github.com/canomorph/canomind/releases/latest" target="_blank" rel="noopener" data-i18n="dl_linux">Linux için indir</a>
+          <div class="stores">
+          <a class="store" hidden data-url="" href="#">
+            <span class="store-label" data-i18n="store_label">Mağazadan indir</span>
+            <span class="store-name">Flathub</span>
+          </a>
+          <a class="store" hidden data-url="" href="#">
+            <span class="store-label" data-i18n="store_label">Mağazadan indir</span>
+            <span class="store-name">Snap Store</span>
+          </a>
+          </div>
+        </div>
+
+        <div class="dl-card" hidden>
+          <h3 data-i18n="plat_android">Android</h3>
+          <div class="stores stores-main">
+          <a class="store" hidden data-url="" href="#">
+            <span class="store-label" data-i18n="store_label">Mağazadan indir</span>
+            <span class="store-name">Google Play</span>
+          </a>
+          </div>
+        </div>
+
+        <div class="dl-card" hidden>
+          <h3 data-i18n="plat_ios">iOS</h3>
+          <div class="stores stores-main">
+          <a class="store" hidden data-url="" href="#">
+            <span class="store-label" data-i18n="store_label">Mağazadan indir</span>
+            <span class="store-name">App Store</span>
+          </a>
+          </div>
+        </div>
+
       </div>
     </section>
   </main>

@@ -66,6 +66,9 @@ const T = {
     dl_win: "Windows için indir",
     dl_mac: "macOS için indir",
     dl_linux: "Linux için indir",
+    plat_android: "Android",
+    plat_ios: "iOS",
+    store_label: "Mağazadan indir",
 
     footer_rights: "© 2026 Canomorph Creative. CanoMind, MIT lisansı ile yayınlanmaktadır.",
 
@@ -279,6 +282,9 @@ const T = {
     dl_win: "Download for Windows",
     dl_mac: "Download for macOS",
     dl_linux: "Download for Linux",
+    plat_android: "Android",
+    plat_ios: "iOS",
+    store_label: "Download on",
 
     footer_rights: "© 2026 Canomorph Creative. CanoMind is released under the MIT License.",
 
@@ -491,4 +497,24 @@ const T = {
       location.reload();
     });
   }
+})();
+
+/* Mağaza bağlantıları: data-url boşsa gizli kalır; dolduğunda görünür.
+   Kartın içinde görünür bağlantı yoksa kart da gizlenir. */
+(function () {
+  document.querySelectorAll("a.store[data-url]").forEach(a => {
+    const u = (a.dataset.url || "").trim();
+    if (u) {
+      a.href = u;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.hidden = false;
+    } else {
+      a.hidden = true;
+    }
+  });
+  document.querySelectorAll(".dl-card").forEach(card => {
+    const visible = [...card.querySelectorAll("a")].some(a => !a.hidden);
+    card.hidden = !visible;
+  });
 })();

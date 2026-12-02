@@ -1,5 +1,6 @@
 /* ===== Renkler: tarayıcı koyu modu (varsayılan) ===== */
 :root {
+  color-scheme: dark;
   --bg: #0b0d14;
   --surface: #151924;
   --surface-2: #1d2233;
@@ -17,6 +18,7 @@
 /* ===== Tarayıcı açık modu ===== */
 @media (prefers-color-scheme: light) {
   :root {
+    color-scheme: light;
     --bg: #f6f7f9;
     --surface: #ffffff;
     --surface-2: #eceff4;
@@ -81,11 +83,14 @@ body { top: 0 !important; }
 }
 .brand:hover { text-decoration: none; color: var(--accent-text); }
 
+.top .wrap { flex-wrap: nowrap; }
 .menu {
   display: flex;
   align-items: center;
   justify-content: flex-end;
   gap: 18px;
+  flex: 1 1 auto;
+  min-width: 0;
   flex-wrap: wrap;
   font-size: 0.92rem;
 }
@@ -105,6 +110,8 @@ select.lang {
   cursor: pointer;
 }
 select.lang:hover, select.lang:focus-visible { border-color: var(--accent-text); outline: none; }
+select.lang option { background: var(--surface); color: var(--text); }
+select.lang option:checked { background: var(--surface-2); }
 
 /* ===== Düzen ===== */
 main { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
@@ -180,11 +187,11 @@ section h2 {
 
 /* Yeşil dolgulu butonlar: yazı her zaman siyah */
 .btn-primary {
-  background: var(--accent);
-  color: var(--on-accent);
+  background: #0DF279;
+  color: #000000;
   box-shadow: 0 8px 30px var(--glow);
 }
-.btn-primary:hover { color: var(--on-accent); }
+.btn-primary:hover { color: #000000; background: #0DF279; }
 
 /* GitHub butonu: siyah zemin, beyaz yazı (her iki modda okunur) */
 .btn-gh {
@@ -197,19 +204,20 @@ section h2 {
 /* ===== Ekran görüntüleri: her görselin yanında başlık ve açıklama ===== */
 .feature-row {
   display: grid;
-  grid-template-columns: 1.25fr 1fr;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
   gap: 48px;
   align-items: center;
   padding: 48px 0;
   border-top: 1px solid var(--border);
 }
 .feature-row:first-of-type { border-top: none; }
-.feature-row.reverse { grid-template-columns: 1fr 1.25fr; }
+.feature-row.reverse { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
 .feature-row.reverse figure { order: 2; }
 .feature-row.reverse .feature-text { order: 1; }
 .feature-row figure { margin: 0; }
 .feature-row img {
   width: 100%;
+  max-width: 100%;
   height: auto;
   display: block;
   border-radius: 14px;
@@ -276,6 +284,7 @@ section h2 {
   .features, .grid3 { grid-template-columns: 1fr; }
   .hero { padding: 80px 0 60px; }
   .menu { gap: 12px; font-size: 0.85rem; justify-content: flex-start; }
-  .feature-row, .feature-row.reverse { grid-template-columns: 1fr; gap: 24px; padding: 36px 0; }
+  .feature-row, .feature-row.reverse { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 36px 0; }
+  .top .wrap { flex-wrap: wrap; }
   .feature-row.reverse figure, .feature-row.reverse .feature-text { order: 0; }
 }

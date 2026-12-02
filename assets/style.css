@@ -357,3 +357,22 @@ section h2 {
   .dl-grid { flex-direction: column; align-items: center; }
   .dl-grid > .dl-card { flex: 0 0 auto; width: 100%; max-width: 340px; }
 }
+
+/* Gereksinim kartları: indirme kartlarıyla aynı, ortalı satır */
+.req-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+}
+.req-grid > .req-card { flex: 0 0 200px; width: 200px; max-width: 200px; }
+@media (max-width: 640px) {
+  .req-grid { flex-direction: column; align-items: center; }
+  .req-grid > .req-card { flex: 0 0 auto; width: 100%; max-width: 340px; }
+}
+
+/* Yasal metinler: başlık ile aynı kenar boşluğu, iki yana yaslı */
+.legal { max-width: 100%; margin: 0; }
+.legal p, .legal li { text-align: justify; text-justify: inter-word; }

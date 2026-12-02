@@ -13,6 +13,7 @@
     <div class="wrap">
       <a class="brand" href="index.html"><img class="logo" src="assets/icon.png" alt="" width="32" height="32">CanoMind</a>
       <nav class="menu">
+        <a href="ozellikler.html" data-i18n="nav_features">Özellikler</a>
         <a href="index.html#indir" data-i18n="nav_download">İndir</a>
         <a href="sss.html" data-i18n="nav_faq">SSS</a>
         <a href="gizlilik.html" data-i18n="nav_privacy">Gizlilik Politikası</a>
@@ -144,21 +145,28 @@
 
     <section class="platforms">
       <h2 data-i18n="platforms_title">Desteklenen işletim sistemleri ve gereksinimler</h2>
-      <div class="grid3">
-        <div class="card os">
+      <div class="req-grid">
+        <div class="card os req-card" data-plat="win">
           <h3 data-i18n="plat_win">Windows</h3>
-          <p data-i18n="req_win">Windows 10</p>
+          <p data-i18n="req_win">Windows 10 · En az 4 GB RAM</p>
         </div>
-        <div class="card os">
+        <div class="card os req-card" data-plat="mac">
           <h3 data-i18n="plat_mac">macOS</h3>
-          <p data-i18n="req_mac">macOS 11 Big Sur veya üzeri (Intel ve Apple Silicon)</p>
+          <p data-i18n="req_mac">macOS 11 Big Sur veya üzeri (Intel ve Apple Silicon) · En az 4 GB RAM</p>
         </div>
-        <div class="card os">
+        <div class="card os req-card" data-plat="linux">
           <h3 data-i18n="plat_linux">Linux</h3>
-          <p data-i18n="req_linux">Ubuntu 22.04 veya eşdeğeri</p>
+          <p data-i18n="req_linux">Ubuntu 22.04 veya eşdeğeri · En az 4 GB RAM</p>
+        </div>
+        <div class="card os req-card" data-plat="android" hidden>
+          <h3 data-i18n="plat_android">Android</h3>
+          <p data-i18n="req_android">[Minimum Android sürümü] · [Minimum RAM]</p>
+        </div>
+        <div class="card os req-card" data-plat="ios" hidden>
+          <h3 data-i18n="plat_ios">iOS</h3>
+          <p data-i18n="req_ios">[Minimum iOS sürümü] · [Minimum RAM]</p>
         </div>
       </div>
-      <p class="note" data-i18n="req_ram">Tüm platformlarda minimum 4 GB RAM</p>
     </section>
 
     <section id="indir" class="download">
@@ -166,7 +174,7 @@
       <p data-i18n="download_sub">Tüm sürümler ve sürüm notları GitHub'da yayınlanır.</p>
       <div class="dl-grid">
 
-        <div class="dl-card">
+        <div class="dl-card" data-plat="win">
           <h3 data-i18n="plat_win">Windows</h3>
           <a class="btn btn-primary" href="https://github.com/canomorph/canomind/releases/latest" target="_blank" rel="noopener" data-i18n="dl_win">Windows için indir</a>
           <div class="stores">
@@ -177,7 +185,7 @@
           </div>
         </div>
 
-        <div class="dl-card">
+        <div class="dl-card" data-plat="mac">
           <h3 data-i18n="plat_mac">macOS</h3>
           <a class="btn btn-primary" href="https://github.com/canomorph/canomind/releases/latest" target="_blank" rel="noopener" data-i18n="dl_mac">macOS için indir</a>
           <div class="stores">
@@ -188,7 +196,7 @@
           </div>
         </div>
 
-        <div class="dl-card">
+        <div class="dl-card" data-plat="linux">
           <h3 data-i18n="plat_linux">Linux</h3>
           <a class="btn btn-primary" href="https://github.com/canomorph/canomind/releases/latest" target="_blank" rel="noopener" data-i18n="dl_linux">Linux için indir</a>
           <div class="stores">
@@ -203,7 +211,7 @@
           </div>
         </div>
 
-        <div class="dl-card" hidden>
+        <div class="dl-card" data-plat="android" hidden>
           <h3 data-i18n="plat_android">Android</h3>
           <div class="stores stores-main">
           <a class="store" hidden data-url="" href="#">
@@ -213,7 +221,7 @@
           </div>
         </div>
 
-        <div class="dl-card" hidden>
+        <div class="dl-card" data-plat="ios" hidden>
           <h3 data-i18n="plat_ios">iOS</h3>
           <div class="stores stores-main">
           <a class="store" hidden data-url="" href="#">

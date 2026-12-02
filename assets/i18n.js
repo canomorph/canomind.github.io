@@ -11,7 +11,9 @@ const T = {
     title_privacy: "Gizlilik Politikası — CanoMind",
     title_terms: "Hüküm ve Kullanım Koşulları — CanoMind",
     title_about: "Hakkında — CanoMind",
+    title_features: "Özellikler — CanoMind",
 
+    nav_features: "Özellikler",
     nav_download: "İndir",
     nav_faq: "SSS",
     nav_privacy: "Gizlilik Politikası",
@@ -56,9 +58,11 @@ const T = {
     plat_win: "Windows",
     plat_mac: "macOS",
     plat_linux: "Linux",
-    req_win: "Windows 10",
-    req_mac: "macOS 11 Big Sur veya üzeri (Intel ve Apple Silicon)",
-    req_linux: "Ubuntu 22.04 veya eşdeğeri",
+    req_win: "Windows 10 · En az 4 GB RAM",
+    req_mac: "macOS 11 Big Sur veya üzeri (Intel ve Apple Silicon) · En az 4 GB RAM",
+    req_linux: "Ubuntu 22.04 veya eşdeğeri · En az 4 GB RAM",
+    req_android: "[Minimum Android sürümü] · [Minimum RAM]",
+    req_ios: "[Minimum iOS sürümü] · [Minimum RAM]",
     req_ram: "Tüm platformlarda minimum 4 GB RAM",
 
     download_title: "Hemen indirin",
@@ -72,6 +76,43 @@ const T = {
 
     footer_rights: "© 2026 Canomorph Creative. CanoMind, MIT lisansı ile yayınlanmaktadır.",
 
+    features_h: "Özellikler",
+    features_html: `
+      <p>CanoMind; diyagram, zihin haritası, not ve planlama araçlarını tek bir masaüstü uygulamada bir araya getirir. Aşağıda uygulamanın temel özelliklerini bulabilirsiniz.</p>
+
+      <h2>Akış şemaları</h2>
+      <p>Visio tarzı şekiller ve bağlayıcılarla süreçlerinizi görsel olarak çizin. Şekilleri sürükleyip bırakarak yerleştirin, bağlayıcılarla ilişkileri gösterin ve diyagramı düzenlerken yapısını koruyun.</p>
+      <ul>
+        <li>Şekillerle hızlı çizim</li>
+        <li>Şekiller arasında bağlayıcılar ve ilişki gösterimi</li>
+        <li>Karmaşık iş akışlarını okunabilir düzende tutma</li>
+      </ul>
+
+      <h2>Zihin haritaları</h2>
+      <p>Ana fikrinizi merkeze yerleştirin ve düşüncelerinizi dallar hâlinde genişletin. Her dal, kendi alt konularıyla birlikte yeniden düzenlenebilir. Beyin fırtınası, araştırma notları ve fikirlerin birbiriyle ilişkisini görmek için uygundur.</p>
+
+      <h2>Gantt planları</h2>
+      <p>Görevlerinizi başlangıç ve bitiş tarihleriyle birlikte zaman çizelgesi üzerinde görün. Görevler arasında bağımlılık tanımlayarak hangi işin hangisine bağlı olduğunu takip edin.</p>
+
+      <h2>Zaman çizelgesi şablonları</h2>
+      <p>Hazır şablonlarla planlamaya hızlıca başlayın. Şablonları kendi görevlerinize, tarihlerinize ve renklerinize göre uyarlayın. Tekrar eden projelerde şablonlar zaman kazandırır.</p>
+
+      <h2>Notlar ve yapılacaklar listeleri</h2>
+      <p>Düşüncelerinizi, çalışma notlarınızı ve yapılacaklar listelerinizi aynı uygulamada tutun. Diyagramlarınızın yanında notlar alarak bağlamı kaybetmeden çalışmaya devam edin.</p>
+
+      <h2>Temalar</h2>
+      <p>Açık, sepya ve koyu tema arasından çalışma ortamınıza uygun olanı seçin. Koyu tema düşük ışıklı ortamlar için, sepya tema uzun okuma ve yazma oturumları için, açık tema ise gün ışığında çalışmak için tasarlanmıştır.</p>
+
+      <h2>Dosya işlemleri ve paylaşım</h2>
+      <p>Çalışmalarınızı istediğiniz konuma ve biçimde kaydedin. Farklı kaydet penceresiyle dosya adını ve hedef klasörü seçin. Hazırladığınız diyagramları ve belgeleri paylaşarak ekibinizle veya başkalarıyla kolayca paylaşın.</p>
+
+      <h2>Çevrimdışı çalışma</h2>
+      <p>CanoMind varsayılan olarak çevrimdışı çalışır. Hesap oluşturmanız, oturum açmanız veya bulut senkronizasyonu kurmanız gerekmez. Dosyalarınız yalnızca kendi bilgisayarınızda saklanır.</p>
+
+      <h2>Platformlar ve açık kaynak</h2>
+      <p>CanoMind; Windows, macOS ve Linux'ta kullanılabilir. MIT lisansı ile açık kaynak olarak yayınlanır, kaynak kodu GitHub üzerinde herkese açıktır.</p>
+    `,
+
     faq_h: "Sık Sorulan Sorular",
     faq_html: `
       <details>
@@ -80,7 +121,7 @@ const T = {
       </details>
       <details>
         <summary>Hangi işletim sistemlerini destekliyor?</summary>
-        <p>Windows 10, macOS 11 Big Sur ve üzeri, Ubuntu 22.04 veya eşdeğeri Linux dağıtımları. Tüm platformlarda minimum 4 GB RAM gerekir.</p>
+        <p>Windows 10, macOS 11 Big Sur ve üzeri, Ubuntu 22.04 veya eşdeğeri Linux dağıtımları. Masaüstü sürümler için en az 4 GB RAM gerekir. Android ve iOS sürümleri için gereksinimler [sürümleri yazın] ilgili mağazada belirtilecektir.</p>
       </details>
       <details>
         <summary>İnternet olmadan çalışır mı?</summary>
@@ -216,7 +257,7 @@ const T = {
       <p>CanoMind; akış şemaları, zihin haritaları, notlar, yapılacaklar listeleri ve Gantt planlarını tek bir masaüstü uygulamada bir araya getirmek için geliştirilmiştir. Varsayılan olarak çevrimdışı çalışır; kendi özgün içeriklerinizi oluşturmanıza ve hazırladığınız dosyaları paylaşmanıza olanak tanır.</p>
       <p>Uygulama MIT lisansı ile açık kaynak olarak yayınlanmaktadır. Windows, macOS ve Linux'ta kullanılabilir. TypeScript ile yazılmıştır.</p>
       <h2>Geliştirici</h2>
-      <p>Canomorph Creative<br>[Şirket adı oluşturulduğunda burada güncellenecektir.]</p>
+      <p>Canomorph Creative</p>
       <h2>İletişim</h2>
       <p>E-posta: [E-posta adresi]<br>GitHub: <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>`
   },
@@ -227,7 +268,9 @@ const T = {
     title_privacy: "Privacy Policy — CanoMind",
     title_terms: "Terms of Use — CanoMind",
     title_about: "About — CanoMind",
+    title_features: "Features — CanoMind",
 
+    nav_features: "Features",
     nav_download: "Download",
     nav_faq: "FAQ",
     nav_privacy: "Privacy Policy",
@@ -272,9 +315,11 @@ const T = {
     plat_win: "Windows",
     plat_mac: "macOS",
     plat_linux: "Linux",
-    req_win: "Windows 10",
-    req_mac: "macOS 11 Big Sur or later (Intel and Apple Silicon)",
-    req_linux: "Ubuntu 22.04 or equivalent",
+    req_win: "Windows 10 · At least 4 GB RAM",
+    req_mac: "macOS 11 Big Sur or later (Intel and Apple Silicon) · At least 4 GB RAM",
+    req_linux: "Ubuntu 22.04 or equivalent · At least 4 GB RAM",
+    req_android: "[Minimum Android version] · [Minimum RAM]",
+    req_ios: "[Minimum iOS version] · [Minimum RAM]",
     req_ram: "Minimum 4 GB RAM on all platforms",
 
     download_title: "Download now",
@@ -288,6 +333,43 @@ const T = {
 
     footer_rights: "© 2026 Canomorph Creative. CanoMind is released under the MIT License.",
 
+    features_h: "Features",
+    features_html: `
+      <p>CanoMind brings diagram, mind map, note and planning tools together in one desktop app. The main features are listed below.</p>
+
+      <h2>Flowcharts</h2>
+      <p>Draw your processes visually with Visio-style shapes and connectors. Drag and drop shapes into place, show relationships with connectors, and keep the structure of your diagram while editing.</p>
+      <ul>
+        <li>Fast drawing with shapes</li>
+        <li>Connectors and relationship display between shapes</li>
+        <li>Keeping complex workflows readable</li>
+      </ul>
+
+      <h2>Mind maps</h2>
+      <p>Place your main idea at the center and expand your thoughts into branches. Each branch can be reorganized together with its sub-topics. Suitable for brainstorming, research notes and seeing how ideas relate to each other.</p>
+
+      <h2>Gantt charts</h2>
+      <p>See your tasks on a timeline with their start and end dates. Define dependencies between tasks to track which work depends on which.</p>
+
+      <h2>Timeline templates</h2>
+      <p>Start planning quickly with ready-made templates. Adapt the templates to your own tasks, dates and colors. Templates save time on recurring projects.</p>
+
+      <h2>Notes and to-do lists</h2>
+      <p>Keep your thoughts, work notes and to-do lists in the same app. Take notes alongside your diagrams and continue working without losing context.</p>
+
+      <h2>Themes</h2>
+      <p>Choose the light, sepia or dark theme that suits your working environment. The dark theme is designed for low-light conditions, the sepia theme for long reading and writing sessions, and the light theme for working in daylight.</p>
+
+      <h2>File operations and sharing</h2>
+      <p>Save your work to the location and format you want. Use the Save As window to choose the file name and target folder. Share the diagrams and documents you prepare with your team or with others.</p>
+
+      <h2>Offline use</h2>
+      <p>CanoMind works offline by default. You do not need to create an account, sign in or set up cloud sync. Your files are stored only on your own computer.</p>
+
+      <h2>Platforms and open source</h2>
+      <p>CanoMind is available on Windows, macOS and Linux. It is released as open source under the MIT License, and its source code is publicly available on GitHub.</p>
+    `,
+
     faq_h: "Frequently Asked Questions",
     faq_html: `
       <details>
@@ -296,7 +378,7 @@ const T = {
       </details>
       <details>
         <summary>Which operating systems are supported?</summary>
-        <p>Windows 10, macOS 11 Big Sur and later, and Ubuntu 22.04 or equivalent Linux distributions. All platforms require at least 4 GB RAM.</p>
+        <p>Windows 10, macOS 11 Big Sur and later, and Ubuntu 22.04 or equivalent Linux distributions. Desktop versions require at least 4 GB RAM. Android and iOS requirements [enter versions] will be listed in the respective store.</p>
       </details>
       <details>
         <summary>Does it work without an internet connection?</summary>
@@ -431,7 +513,7 @@ const T = {
       <p>CanoMind was built to bring flowcharts, mind maps, notes, to-do lists and Gantt plans together in one desktop app. It works offline by default and lets you create your own original mind maps, notes and to-do lists, and share the files you prepare.</p>
       <p>The app is released as open source under the MIT License. It is available on Windows, macOS and Linux. It is written in TypeScript.</p>
       <h2>Developer</h2>
-      <p>Canomorph Creative<br>[Company name, if established, will be updated here.]</p>
+      <p>Canomorph Creative</p>
       <h2>Contact</h2>
       <p>Email: [Email address]<br>GitHub: <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>`
   }
@@ -516,5 +598,13 @@ const T = {
   document.querySelectorAll(".dl-card").forEach(card => {
     const visible = [...card.querySelectorAll("a")].some(a => !a.hidden);
     card.hidden = !visible;
+  });
+})();
+
+/* Gereksinim kartları, aynı platformun indirme kartı görünürse görünür. */
+(function () {
+  document.querySelectorAll(".req-card[data-plat]").forEach(req => {
+    const dl = document.querySelector('.dl-card[data-plat="' + req.dataset.plat + '"]');
+    req.hidden = !dl || dl.hidden;
   });
 })();

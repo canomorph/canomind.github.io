@@ -19,7 +19,7 @@ const T = {
     nav_about: "Hakkında",
 
     hero_title: "Fikirlerinizi diyagrama dönüştürün.",
-    hero_sub: "Akış şemaları, zihin haritaları ve Gantt planları tek bir masaüstü uygulamada. İnternet gerektirmez.",
+    hero_sub: "Akış şemaları, zihin haritaları, notlar ve Gantt planları tek bir masaüstü uygulamada. Varsayılan olarak çevrimdışı çalışır.",
     hero_cta: "İndir",
     btn_github: "GitHub'da görüntüle",
 
@@ -39,10 +39,10 @@ const T = {
     plat_win: "Windows",
     plat_mac: "macOS",
     plat_linux: "Linux",
-    req_win: "Windows 11 (sürüm 26H2 ile derlendi)",
-    req_mac: "[macOS sürümünü yazın] · GitHub Actions ile derlenir",
-    req_linux: "[Dağıtım ve sürümü yazın] · GitHub Actions ile derlenir",
-    req_ram: "[Minimum RAM ve disk alanını yazın]",
+    req_win: "Windows 10",
+    req_mac: "macOS 11 Big Sur veya üzeri (Intel ve Apple Silicon)",
+    req_linux: "Ubuntu 22.04 veya eşdeğeri",
+    req_ram: "Tüm platformlarda minimum 4 GB RAM",
 
     download_title: "Hemen indirin",
     download_sub: "Tüm sürümler ve sürüm notları GitHub'da yayınlanır.",
@@ -50,21 +50,21 @@ const T = {
     dl_mac: "macOS için indir",
     dl_linux: "Linux için indir",
 
-    footer_rights: "© 2026 CanoMind. Tüm hakları saklıdır.",
+    footer_rights: "© 2026 Canomorph Creative. CanoMind, MIT lisansı ile yayınlanmaktadır.",
 
     faq_h: "Sık Sorulan Sorular",
     faq_html: `
       <details>
         <summary>CanoMind ücretsiz mi?</summary>
-        <p>[Ücretlendirme bilgisini buraya yazın.]</p>
+        <p>Evet. CanoMind, MIT lisansı ile açık kaynak olarak yayınlanmaktadır. Lisans koşulları için <a href="kosullar.html">Hüküm ve Kullanım Koşulları</a> sayfasına bakın.</p>
       </details>
       <details>
         <summary>Hangi işletim sistemlerini destekliyor?</summary>
-        <p>Windows 11, macOS ve Linux. [Desteklenen minimum sürümleri yazın.]</p>
+        <p>Windows 10, macOS 11 Big Sur ve üzeri, Ubuntu 22.04 veya eşdeğeri Linux dağıtımları. Tüm platformlarda minimum 4 GB RAM gerekir.</p>
       </details>
       <details>
         <summary>İnternet olmadan çalışır mı?</summary>
-        <p>Evet. CanoMind tamamen yerel çalışır. Diyagramlarınızı internet bağlantısı olmadan oluşturabilir ve düzenleyebilirsiniz.</p>
+        <p>Evet. CanoMind varsayılan olarak çevrimdışı çalışır. Zihin haritalarınızı, notlarınızı, yapılacaklar listelerinizi ve diyagramlarınızı internet bağlantısı olmadan oluşturabilir, düzenleyebilir ve paylaşabilirsiniz.</p>
       </details>
       <details>
         <summary>Hesap oluşturmam gerekiyor mu? Senkronizasyon var mı?</summary>
@@ -79,6 +79,10 @@ const T = {
         <p>Uygulamayı Finder'da sağ tıklayıp "Aç" seçeneğini kullanın veya Sistem Ayarları > Gizlilik ve Güvenlik bölümünden izin verin.</p>
       </details>
       <details>
+        <summary>Açık kaynak olduğu için kaynak koduna ulaşabilir miyim?</summary>
+        <p>Evet. Kaynak kodu GitHub üzerinde <a href="https://github.com/canomorph/canomind" target="_blank" rel="noopener">canomorph/canomind</a> deposunda yer alır.</p>
+      </details>
+      <details>
         <summary>Hata bildirebilir veya öneride bulunabilir miyim?</summary>
         <p>Evet. GitHub üzerindeki <a href="https://github.com/canomorph/canomind/issues" target="_blank" rel="noopener">Issues</a> sayfasından bildirebilirsiniz.</p>
       </details>`,
@@ -86,50 +90,115 @@ const T = {
     privacy_h: "Gizlilik Politikası",
     privacy_html: `
       <p>Son güncelleme: [GG.AA.YYYY]</p>
-      <h2>1. Genel bakış</h2>
-      <p>CanoMind, verilerinizi sizin cihazınızda tutmak üzere tasarlanmıştır. Uygulama internet bağlantısı olmadan çalışır; hesap oluşturma, oturum açma veya bulut senkronizasyonu özelliği yoktur.</p>
-      <h2>2. Toplanan veriler</h2>
-      <p>CanoMind, kullanıcı verilerini geliştiriciye veya üçüncü kişilere göndermez. Oluşturduğunuz diyagramlar ve dosyalar yalnızca cihazınızda saklanır.</p>
-      <h2>3. Üçüncü taraf hizmetler</h2>
-      <p>Uygulama analitik, reklam veya çökme raporlama hizmeti kullanmaz.</p>
-      <h2>4. Güncellemeler</h2>
-      <p>Uygulama kendiliğinden internete bağlanarak güncelleme denetlemez. Yeni sürümler GitHub Releases üzerinden manuel olarak indirilir.</p>
-      <h2>5. Veri güvenliği ve haklarınız</h2>
-      <p>Verileriniz cihazınızda olduğu için silme işlemini doğrudan kendiniz yaparsınız. Türkiye'de 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamındaki haklarınız saklıdır. Sorularınız için aşağıdaki iletişim adresini kullanabilirsiniz.</p>
-      <h2>6. İletişim</h2>
-      <p>[E-posta adresinizi buraya yazın]</p>`,
+      <p>Bu Gizlilik Politikası; CanoMind masaüstü uygulamasını ve bu web sitesini kapsar. Geliştirici: Canomorph Creative [Ticari unvan değişirse burada güncellenecektir].</p>
+
+      <h2>1. Genel ilke</h2>
+      <p>CanoMind, verilerinizi sizin cihazınızda tutmak üzere tasarlanmıştır. Uygulama varsayılan olarak çevrimdışı çalışır. Hesap oluşturmanız, kayıt olmanız veya kişisel bilgi vermeniz gerekmez.</p>
+
+      <h2>2. Uygulama tarafından toplanan veriler</h2>
+      <p>CanoMind uygulaması; ad, soyad, e-posta, telefon, konum, kişi rehberi veya benzeri kişisel verileri toplamaz. Uygulama kullanım istatistikleri, cihaz tanımlayıcıları, çerez veya izleme bilgileri üretmez ve bunları geliştiriciye iletmez.</p>
+      <p>Oluşturduğunuz diyagramlar, zihin haritaları, notlar, yapılacaklar listeleri ve diğer dosyalar yalnızca cihazınızda saklanır. Bu içerikler geliştiriciye gönderilmez.</p>
+
+      <h2>3. Ağ bağlantıları</h2>
+      <p>Uygulama, normal kullanımda herhangi bir sunucuya bağlanmaz. Yalnızca siz açıkça bir bağlantıyı (örneğin GitHub sayfası veya bir web adresi) açtığınızda, o sitenin kendi gizlilik politikası geçerli olur. Bu bağlantılar dışındaki hiçbir ağ isteği uygulama tarafından otomatik olarak yapılmaz.</p>
+      <p>[Uygulamada ağ bağlantısı gerektiren bir özellik (ör. güncelleme denetimi, bağlantılı paylaşım) varsa, bu özelliği, hangi veriyi gönderdiğini ve hangi sunucuya bağlandığını burada açıklayın. Yoksa bu paragrafı olduğu gibi bırakın.]</p>
+
+      <h2>4. Web sitesi</h2>
+      <p>Bu tanıtım sitesi statik sayfalardan oluşur. Site, geliştirici tarafından kişisel veri toplamaya yönelik bir form, hesap sistemi veya reklam içermez. Site, GitHub Pages altyapısı üzerinde barındırılmaktadır. GitHub, sunucu günlüklerinde IP adresi gibi teknik verileri kendi gizlilik politikası çerçevesinde işleyebilir. Bu konuda ayrıntılı bilgi için GitHub'ın gizlilik politikasına bakabilirsiniz.</p>
+      <p>[Web sitesinde analitik, reklam veya çerez aracı kullanılıyorsa burada belirtin. Kullanılmıyorsa bu cümleyi bırakın: "Bu sitede analitik, reklam veya izleme çerezi kullanılmamaktadır."]</p>
+
+      <h2>5. Veri paylaşımı ve üçüncü taraflar</h2>
+      <p>Geliştirici, kullanıcılara ait herhangi bir veriyi satmaz, kiralamaz veya pazarlama amacıyla üçüncü kişilerle paylaşmaz. Yasal bir yükümlülük, mahkeme kararı veya resmi makam talebi olması durumunda yalnızca bu talebin gerektirdiği ölçüde bilgi paylaşılabilir.</p>
+
+      <h2>6. Veri güvenliği</h2>
+      <p>Verilerin güvenliği büyük ölçüde cihazınızdaki güvenlik önlemlerine bağlıdır. Dosyalarınızı düzenli olarak yedeklemeniz ve cihazınızı yetkisiz erişime karşı korumanız önerilir. Geliştirici, uygulamanın açık kaynak kodunu GitHub üzerinde herkesin incelemesine açık tutar.</p>
+
+      <h2>7. Saklama ve silme</h2>
+      <p>Uygulama tarafından geliştiriciye aktarılan bir veri olmadığı için geliştiricinin saklayacağı bir kullanıcı verisi yoktur. Oluşturduğunuz dosyaları, uygulamayı kaldırarak veya dosyaları silerek kendiniz kaldırabilirsiniz.</p>
+
+      <h2>8. Çocukların gizliliği</h2>
+      <p>CanoMind, bilerek 13 yaş altındaki çocuklardan kişisel veri toplamaz. Uygulamanın kullanımı, ülkenizdeki yasal yaş sınırlarına ve veli denetimine tabi olabilir.</p>
+
+      <h2>9. Türkiye: Kişisel Verilerin Korunması Kanunu (KVKK, 6698 sayılı)</h2>
+      <p>Veri sorumlusu: Canomorph Creative [Ticari unvan ve adres bilgisi]. Yukarıda açıklandığı üzere, geliştirici kullanıcılara ait kişisel verileri toplamamakta, işlememekte ve aktarmamaktadır. Buna rağmen KVKK'nın 11. maddesi kapsamındaki haklarınız saklıdır: kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, KVKK'da öngörülen şartlar çerçevesinde silinmesini veya yok edilmesini isteme, bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemler ile analiz edilmesi sonucu aleyhinize bir sonuç doğmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme. Başvurularınızı yukarıdaki iletişim adresine yazılı olarak iletebilirsiniz.</p>
+
+      <h2>10. Avrupa Birliği: Genel Veri Koruma Tüzüğü (GDPR)</h2>
+      <p>Avrupa Ekonomik Alanı'nda yaşıyorsanız, geliştirici kişisel veri işlemediği için GDPR kapsamında bir veri sorumlusu faaliyeti yürütmemektedir. Uygulamanın kullanımı sırasında hiçbir kişisel veri toplanmadığından, GDPR kapsamındaki erişim, düzeltme, silme, işlemeyi kısıtlama ve veri taşınabilirliği haklarının uygulanacağı bir veri işleme bulunmamaktadır. Yine de sorularınız için iletişim bölümündeki adresi kullanabilirsiniz. [Geliştirici AB'de bir temsilci atarsa veya bir veri koruma sorumlusu belirlerse, bilgilerini burada belirtin.]</p>
+
+      <h2>11. Amerika Birleşik Devletleri</h2>
+      <p>Geliştirici, Amerika Birleşik Devletleri'ndeki eyalet gizlilik yasalarının (ör. California Consumer Privacy Act) eşik koşullarını karşılayacak düzeyde kişisel veri toplamamaktadır. Bu nedenle, söz konusu yasalar kapsamında ayrıca bildirimde bulunulması gerekmemektedir. [Gelecekte ABD'de kişisel veri toplanmaya başlanırsa bu bölüm güncellenecektir.]</p>
+
+      <h2>12. Politika değişiklikleri</h2>
+      <p>Bu politika gerektiğinde güncellenebilir. Yapılan önemli değişiklikler bu sayfada yayımlanır ve sayfanın üstündeki "son güncelleme" tarihi değiştirilir.</p>
+
+      <h2>13. İletişim</h2>
+      <p>Gizlilik ile ilgili sorularınız ve haklarınızı kullanma talepleriniz için: [E-posta adresi]</p>`,
 
     terms_h: "Hüküm ve Kullanım Koşulları",
     terms_html: `
       <p>Son güncelleme: [GG.AA.YYYY]</p>
+      <p>Bu koşullar; <strong>CanoMind</strong> masaüstü uygulamasının ve bu web sitesinin kullanımını düzenler. Geliştirici: Canomorph Creative [Ticari unvan değişirse burada güncellenecektir].</p>
+
       <h2>1. Kabul</h2>
-      <p>CanoMind'ı indirerek veya kullanarak bu koşulları kabul etmiş sayılırsınız. Kabul etmiyorsanız uygulamayı kullanmayın.</p>
-      <h2>2. Lisans</h2>
-      <p>Size, uygulamayı kişisel veya ticari amaçlarla kullanmanız için sınırlı, münhasır olmayan ve devredilemez bir lisans verilir. [Lisans türünü (ör. MIT, kapalı kaynak) buraya yazın.]</p>
-      <h2>3. Fikri mülkiyet</h2>
-      <p>CanoMind'ın yazılımı, tasarımı ve markası geliştiricisine aittir. Oluşturduğunuz diyagramlar size aittir.</p>
-      <h2>4. Kullanım kısıtlamaları</h2>
+      <p>CanoMind'ı indirerek, kurarak, çalıştırarak veya bu web sitesini kullanarak işbu koşulları kabul etmiş sayılırsınız. Kabul etmiyorsanız uygulamayı kullanmayın ve siteyi ziyaret etmeyin. Koşulları kabul etmeniz, kullandığınız dönemde geçerli olan sürümü kabul ettiğiniz anlamına gelir.</p>
+
+      <h2>2. Hizmetin tanımı</h2>
+      <p>CanoMind, akış şemaları, zihin haritaları, notlar, yapılacaklar listeleri, Gantt planları ve benzeri diyagram/belge özelliklerini sağlayan bir masaüstü uygulamadır. Uygulama varsayılan olarak çevrimdışı çalışır; hesap, oturum açma veya bulut senkronizasyonu gerektirmez. Hizmet, Windows, macOS ve Linux işletim sistemlerinde kullanılabilir. Minimum sistem gereksinimleri web sitesinde belirtilmiştir.</p>
+
+      <h2>3. Lisans</h2>
+      <p>CanoMind, <strong>MIT Lisansı</strong> kapsamında açık kaynak olarak yayınlanmaktadır. MIT Lisansı; kaynak kodunu kullanma, kopyalama, değiştirme, birleştirme, yayımlama, dağıtma, alt lisanslama ve satma haklarını, ilgili telif hakkı bildiriminin ve lisans metninin yazılım kopyalarında korunması koşuluyla tanır. Lisansın tam metni, kaynak kodu deposunda yer alan LICENSE dosyasındadır. Yazılım "olduğu gibi" sunulur; MIT Lisansı'nda belirtildiği üzere hiçbir açık veya zımni garanti verilmez. Lisans metninde bir çelişki olması durumunda, MIT Lisansı'nın metni esas alınır.</p>
+      <p>MIT Lisansı, uygulamanın kullanımına ilişkin bu koşulların kapsamını daraltmaz; bu koşullar ile lisans metni birlikte okunur.</p>
+
+      <h2>4. Fikri mülkiyet</h2>
+      <p>CanoMind yazılımının kaynak kodu, tasarımı, arayüzü, metinleri ve "CanoMind" adı ile logosu (varsa) Canomorph Creative'e aittir. Üçüncü taraf kütüphaneler, kendi lisansları kapsamında kullanılır; bu kütüphanelerin lisans bildirimleri kaynak kodu deposunda ayrıca belirtilmiştir. Uygulama içinde oluşturduğunuz diyagramlar, zihin haritaları, notlar ve diğer içerikler size aittir. Geliştirici bu içerikler üzerinde herhangi bir hak talep etmez.</p>
+
+      <h2>5. Kullanım kuralları</h2>
       <ul>
-        <li>Uygulamayı yasa dışı amaçlarla kullanamazsınız.</li>
-        <li>Uygulamanın tersine mühendisliğini yapamaz veya kaynak kodunu lisans dışında kullanamazsınız.</li>
+        <li>Uygulamayı ve web sitesini yürürlükteki yasalara uygun şekilde kullanacaksınız.</li>
+        <li>Başkalarının fikri mülkiyet haklarını, gizliliğini veya diğer yasal haklarını ihlal edecek içerik oluşturmayacaksınız.</li>
+        <li>Uygulamanın güvenliğini bozmaya, kötü amaçlı yazılım dağıtmaya veya yetkisiz erişim denemelerinde bulunmaya çalışmayacaksınız.</li>
+        <li>Web sitesinin işleyişini engelleyen, aşırı yük bindiren veya veri toplamaya yönelik otomatik araçlar (robot, tarayıcı, kazıyıcı) kullanmayacaksınız. Arama motorlarının sitenin içeriğini dizinlemesi bu maddenin dışındadır.</li>
       </ul>
-      <h2>5. Garanti reddi</h2>
-      <p>Uygulama "olduğu gibi" sunulur. Belirli bir amaca uygunluk dahil açık veya zımni hiçbir garanti verilmez.</p>
-      <h2>6. Sorumluluğun sınırlandırılması</h2>
-      <p>Yasaların izin verdiği ölçüde, uygulamanın kullanımından doğabilecek dolaylı zararlardan geliştirici sorumlu tutulamaz. Verilerinizi düzenli olarak yedekleyin.</p>
-      <h2>7. Değişiklikler</h2>
-      <p>Bu koşullar zaman zaman güncellenebilir. Güncel sürüm bu sayfada yayınlanır.</p>
-      <h2>8. Uygulanacak hukuk ve yetki</h2>
-      <p>Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Bu koşullardan doğabilecek uyuşmazlıklarda Türkiye Cumhuriyeti mahkemeleri ve icra daireleri yetkilidir. Tüketici mevzuatından doğan zorunlu haklarınız saklıdır.</p>`,
+      <p>Açık kaynak lisansı, kaynak koduyla birlikte yasal ve üçüncü taraf haklarına saygı gösterilmesini gerektirir. Lisans kapsamındaki kullanım ve dağıtım, bu bölümdeki kurallara tabidir.</p>
+
+      <h2>6. Web sitesi içeriği</h2>
+      <p>Web sitesindeki bilgiler yalnızca genel bilgilendirme amacı taşır. Hukuki, teknik, finansal veya tıbbi tavsiye niteliği taşımaz. İçerik eksik, hatalı veya güncel olmayabilir. Bu bilgilere dayanarak aldığınız kararların sorumluluğu size aittir.</p>
+
+      <h2>7. Bağlantılar ve üçüncü taraf hizmetler</h2>
+      <p>Web sitesi; GitHub ve diğer üçüncü taraf sitelere bağlantılar içerebilir. Bu sitelerin içeriğinden, gizlilik uygulamalarından veya doğruluğundan geliştirici sorumlu değildir. Bağlantılar yalnızca kolaylık amacıyla verilmiştir ve bir onay anlamına gelmez.</p>
+
+      <h2>8. Garanti reddi</h2>
+      <p>Yasaların izin verdiği azami ölçüde; uygulama ve web sitesi "olduğu gibi" ve "mevcut hâliyle" sunulur. Ticari elverişlilik, belirli bir amaca uygunluk, kesintisiz veya hatasız çalışma ya da veri kaybı olmayacağına dair açık veya zımni hiçbir garanti verilmez.</p>
+
+      <h2>9. Sorumluluğun sınırlandırılması</h2>
+      <p>Yasaların izin verdiği azami ölçüde; Canomorph Creative ve çalışanları, uygulamanın veya web sitesinin kullanımından ya da kullanılamamasından doğan dolaylı, tesadüfi, özel veya sonuç olarak ortaya çıkan zararlardan (veri kaybı, kâr kaybı, iş kesintisi, üçüncü kişi talepleri dâhil) sorumlu tutulamaz. Yasaların zorunlu kıldığı hâllerde, özellikle kasten veya ağır kusurdan doğan zararlar ile kişisel yaralanma veya ölüm hâllerinde bu sınırlama uygulanmaz. Verilerinizi düzenli olarak yedeklemeniz önerilir.</p>
+
+      <h2>10. Ticari markalar</h2>
+      <p>"CanoMind" adı ve ilgili görseller, Canomorph Creative'in ticari markası veya ticari adı olarak kullanılabilir. Bu marka ve adların izinsiz kullanımı yasaktır. MIT Lisansı, marka haklarına ilişkin bir lisans vermez. [Marka tescil durumu varsa buraya yazın.]</p>
+
+      <h2>11. Fesih</h2>
+      <p>Bu koşulları ihlal etmeniz hâlinde, kullanım hakkınız sona erer. Uygulamayı kaldırarak ve web sitesini kullanmayı bırakarak istediğiniz zaman kullanımı sonlandırabilirsiniz. MIT Lisansı kapsamında daha önce alınmış kopyalar, lisansın kendi koşulları çerçevesinde geçerliliğini sürdürür.</p>
+
+      <h2>12. Değişiklikler</h2>
+      <p>Geliştirici bu koşulları ve uygulamayı zaman zaman değiştirebilir. Değişiklikler bu sayfada yayımlanır ve yayım tarihinden itibaren geçerli olur. Değişikliklerden sonra uygulamayı kullanmaya devam etmeniz, güncel koşulları kabul ettiğiniz anlamına gelir.</p>
+
+      <h2>13. Uygulanacak hukuk ve yetki</h2>
+      <p>Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Bu koşullardan doğan veya bunlarla bağlantılı uyuşmazlıklarda Türkiye Cumhuriyeti mahkemeleri ve icra daireleri yetkilidir. Tüketici olarak sahip olduğunuz, Türkiye'de veya bulunduğunuz ülkede zorunlu olarak uygulanacak hakların saklı olduğunu kabul edersiniz. [Mahkeme veya tüketici hakem heyeti bilgisi gerekiyorsa buraya yazın.]</p>
+
+      <h2>14. Genel hükümler</h2>
+      <p>Bu koşullardan herhangi birinin geçersiz olması, diğer hükümlerin geçerliliğini etkilemez. Geliştirici tarafından bir hakkın kullanılmaması, bu hakkından vazgeçildiği anlamına gelmez.</p>
+
+      <h2>15. İletişim</h2>
+      <p>Koşullarla ilgili sorularınız için: [E-posta adresi]</p>`,
 
     about_h: "Hakkında",
     about_html: `
-      <p>CanoMind; akış şemaları, zihin haritaları ve Gantt planlarını tek bir masaüstü uygulamada bir araya getirmek için geliştirilmiştir. Hızlı açılması, hafif olması ve internetsiz çalışması öncelikli hedeflerimizdir.</p>
-      <p>Uygulama TypeScript ile yazılmıştır.</p>
+      <p>CanoMind; akış şemaları, zihin haritaları, notlar, yapılacaklar listeleri ve Gantt planlarını tek bir masaüstü uygulamada bir araya getirmek için geliştirilmiştir. Varsayılan olarak çevrimdışı çalışır; kendi özgün içeriklerinizi oluşturmanıza ve hazırladığınız dosyaları paylaşmanıza olanak tanır.</p>
+      <p>Uygulama MIT lisansı ile açık kaynak olarak yayınlanmaktadır. Windows, macOS ve Linux'ta kullanılabilir. TypeScript ile yazılmıştır.</p>
       <h2>Geliştirici</h2>
-      <p>[Adınız veya ekibinizin adı]<br>Türkiye'de geliştiriliyor.<br>[Kısa tanıtım: ne yaptığınız, ilgi alanlarınız.]</p>
+      <p>Canomorph Creative<br>[Şirket adı oluşturulduğunda burada güncellenecektir.]</p>
       <h2>İletişim</h2>
-      <p>E-posta: [adres]<br>GitHub: <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>`
+      <p>E-posta: [E-posta adresi]<br>GitHub: <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>`
   },
 
   en: {
@@ -146,7 +215,7 @@ const T = {
     nav_about: "About",
 
     hero_title: "Turn your ideas into diagrams.",
-    hero_sub: "Flowcharts, mind maps and Gantt plans in one desktop app. No internet required.",
+    hero_sub: "Flowcharts, mind maps, notes and Gantt plans in one desktop app. Works offline by default.",
     hero_cta: "Download",
     btn_github: "View on GitHub",
 
@@ -166,10 +235,10 @@ const T = {
     plat_win: "Windows",
     plat_mac: "macOS",
     plat_linux: "Linux",
-    req_win: "Windows 11 (built with version 26H2)",
-    req_mac: "[Enter macOS version] · Built with GitHub Actions",
-    req_linux: "[Enter distribution and version] · Built with GitHub Actions",
-    req_ram: "[Enter minimum RAM and disk space]",
+    req_win: "Windows 10",
+    req_mac: "macOS 11 Big Sur or later (Intel and Apple Silicon)",
+    req_linux: "Ubuntu 22.04 or equivalent",
+    req_ram: "Minimum 4 GB RAM on all platforms",
 
     download_title: "Download now",
     download_sub: "All versions and release notes are published on GitHub.",
@@ -177,21 +246,21 @@ const T = {
     dl_mac: "Download for macOS",
     dl_linux: "Download for Linux",
 
-    footer_rights: "© 2026 CanoMind. All rights reserved.",
+    footer_rights: "© 2026 Canomorph Creative. CanoMind is released under the MIT License.",
 
     faq_h: "Frequently Asked Questions",
     faq_html: `
       <details>
         <summary>Is CanoMind free?</summary>
-        <p>[Add pricing information here.]</p>
+        <p>Yes. CanoMind is released as open source under the MIT License. See the <a href="kosullar.html">Terms of Use</a> for details.</p>
       </details>
       <details>
         <summary>Which operating systems are supported?</summary>
-        <p>Windows 11, macOS and Linux. [Enter the minimum supported versions.]</p>
+        <p>Windows 10, macOS 11 Big Sur and later, and Ubuntu 22.04 or equivalent Linux distributions. All platforms require at least 4 GB RAM.</p>
       </details>
       <details>
         <summary>Does it work without an internet connection?</summary>
-        <p>Yes. CanoMind runs entirely locally. You can create and edit diagrams without an internet connection.</p>
+        <p>Yes. CanoMind works offline by default. You can create, edit and share your mind maps, notes, to-do lists and diagrams without an internet connection.</p>
       </details>
       <details>
         <summary>Do I need an account? Is there sync?</summary>
@@ -206,6 +275,10 @@ const T = {
         <p>Right-click the app in Finder and choose "Open", or allow it under System Settings > Privacy & Security.</p>
       </details>
       <details>
+        <summary>Can I access the source code?</summary>
+        <p>Yes. The source code is available on GitHub at <a href="https://github.com/canomorph/canomind" target="_blank" rel="noopener">canomorph/canomind</a>.</p>
+      </details>
+      <details>
         <summary>Can I report a bug or suggest a feature?</summary>
         <p>Yes. Use the <a href="https://github.com/canomorph/canomind/issues" target="_blank" rel="noopener">Issues</a> page on GitHub.</p>
       </details>`,
@@ -213,50 +286,114 @@ const T = {
     privacy_h: "Privacy Policy",
     privacy_html: `
       <p>Last updated: [DD.MM.YYYY]</p>
-      <h2>1. Overview</h2>
-      <p>CanoMind is designed to keep your data on your device. The app works without an internet connection and has no account, sign-in or cloud sync features.</p>
-      <h2>2. Data collection</h2>
-      <p>CanoMind does not send user data to the developer or to third parties. The diagrams and files you create are stored only on your device.</p>
-      <h2>3. Third-party services</h2>
-      <p>The app does not use analytics, advertising or crash reporting services.</p>
-      <h2>4. Updates</h2>
-      <p>The app does not connect to the internet on its own to check for updates. New versions are downloaded manually from GitHub Releases.</p>
-      <h2>5. Security and your rights</h2>
-      <p>Because your data stays on your device, you control its deletion. Under Turkish law, your rights under Law No. 6698 on the Protection of Personal Data remain in effect. For questions, contact us using the address below.</p>
-      <h2>6. Contact</h2>
-      <p>[Add your email address here]</p>`,
+      <p>This Privacy Policy covers the CanoMind desktop application and this website. Developer: Canomorph Creative [will be updated if the legal name changes].</p>
+
+      <h2>1. General principle</h2>
+      <p>CanoMind is designed to keep your data on your device. The app works offline by default. You do not need to create an account, register or provide personal information.</p>
+
+      <h2>2. Data collected by the app</h2>
+      <p>The CanoMind application does not collect names, email addresses, phone numbers, location, contacts or similar personal data. It does not generate usage statistics, device identifiers, cookies or tracking information, and it does not send such information to the developer.</p>
+      <p>The diagrams, mind maps, notes, to-do lists and other files you create are stored only on your device. This content is not sent to the developer.</p>
+
+      <h2>3. Network connections</h2>
+      <p>In normal use, the app does not connect to any server. Only when you explicitly open a link (for example, the GitHub page or a web address) does that website's own privacy policy apply. The app makes no other network requests automatically.</p>
+      <p>[If the app includes a feature that requires a network connection (for example, an update check or a shareable link), describe the feature here, the data it sends and the server it connects to. If there is no such feature, leave this paragraph as it is.]</p>
+
+      <h2>4. Website</h2>
+      <p>This promotional website consists of static pages. It does not contain forms that collect personal data, accounts or advertising. The site is hosted on GitHub Pages. GitHub may process technical data such as IP addresses in its server logs under its own privacy policy, which you can review on GitHub's website.</p>
+      <p>[If analytics, advertising or cookie tools are added to the website, describe them here. Otherwise, keep this sentence: "This website does not use analytics, advertising or tracking cookies."]</p>
+
+      <h2>5. Sharing and third parties</h2>
+      <p>The developer does not sell, rent or share any user data with third parties for marketing purposes. Information may be disclosed only to the extent required by a legal obligation, a court order or an official authority request.</p>
+
+      <h2>6. Data security</h2>
+      <p>Security of your data depends largely on the security measures of your device. We recommend that you back up your files regularly and protect your device against unauthorized access. The source code is publicly available on GitHub for anyone to review.</p>
+
+      <h2>7. Retention and deletion</h2>
+      <p>Because the app does not transfer user data to the developer, the developer holds no user data to retain. You can delete the files you create yourself, or remove the application.</p>
+
+      <h2>8. Children's privacy</h2>
+      <p>CanoMind does not knowingly collect personal data from children under 13. Use of the app may be subject to age limits and parental supervision under the laws of your country.</p>
+
+      <h2>9. Türkiye: Law No. 6698 on the Protection of Personal Data (KVKK)</h2>
+      <p>Data controller: Canomorph Creative [Legal name and address]. As described above, the developer does not collect, process or transfer personal data of users. Nevertheless, your rights under Article 11 of KVKK remain in effect: to learn whether your personal data is processed, to request information if it is, to learn the purpose of processing and whether it is used accordingly, to know the third parties to whom it is transferred domestically or abroad, to request correction if it is incomplete or inaccurate, to request deletion or destruction under the conditions set out in KVKK, to request that third parties to whom the data was transferred be notified of such corrections or deletions, to object to a result arising against you from analysis of data exclusively by automated systems, and to claim compensation for damages suffered due to unlawful processing. You may submit your requests in writing to the contact address below.</p>
+
+      <h2>10. European Union: General Data Protection Regulation (GDPR)</h2>
+      <p>If you are located in the European Economic Area, the developer does not carry out data controller activities under the GDPR, since no personal data is processed through the app or website. Because no personal data is collected, there are no processing activities to which the access, rectification, erasure, restriction and portability rights would apply. You may still use the contact address below for questions. [If the developer appoints an EU representative or a data protection officer, add their details here.]</p>
+
+      <h2>11. United States</h2>
+      <p>The developer does not collect personal information in amounts that meet the thresholds of US state privacy laws (for example, the California Consumer Privacy Act), so no additional disclosures under those laws currently apply. [If personal information collection begins in the future, this section will be updated.]</p>
+
+      <h2>12. Changes to this policy</h2>
+      <p>This policy may be updated when necessary. Material changes will be published on this page and the "last updated" date will be revised.</p>
+
+      <h2>13. Contact</h2>
+      <p>For privacy questions and requests to exercise your rights: [Email address]</p>`,
 
     terms_h: "Terms of Use",
     terms_html: `
       <p>Last updated: [DD.MM.YYYY]</p>
+      <p>These terms govern the use of the <strong>CanoMind</strong> desktop application and this website. Developer: Canomorph Creative [will be updated if the legal name changes].</p>
+
       <h2>1. Acceptance</h2>
-      <p>By downloading or using CanoMind, you agree to these terms. If you do not agree, do not use the app.</p>
-      <h2>2. License</h2>
-      <p>You are granted a limited, non-exclusive, non-transferable license to use the app for personal or commercial purposes. [Specify the license type, e.g. MIT or proprietary.]</p>
-      <h2>3. Intellectual property</h2>
-      <p>The CanoMind software, design and brand belong to its developer. The diagrams you create belong to you.</p>
-      <h2>4. Restrictions</h2>
+      <p>By downloading, installing, running or using CanoMind, or by using this website, you agree to these terms. If you do not agree, do not use the app and do not visit the website. Accepting these terms means accepting the version in effect when you use the app or website.</p>
+
+      <h2>2. Description of the service</h2>
+      <p>CanoMind is a desktop application that provides flowcharts, mind maps, notes, to-do lists, Gantt plans and similar diagram and document features. The app works offline by default and requires no account, sign-in or cloud sync. The service is available on Windows, macOS and Linux. Minimum system requirements are listed on the website.</p>
+
+      <h2>3. License</h2>
+      <p>CanoMind is released as open source under the <strong>MIT License</strong>. The MIT License grants the rights to use, copy, modify, merge, publish, distribute, sublicense and sell copies of the software, provided that the copyright notice and the license text are included in all copies or substantial portions of the software. The full text of the license is in the LICENSE file in the source code repository. The software is provided "as is", and, as stated in the MIT License, no express or implied warranty is given. If there is any inconsistency between these terms and the MIT License regarding the software's license, the text of the MIT License prevails.</p>
+
+      <h2>4. Intellectual property</h2>
+      <p>The CanoMind source code, design, interface, texts and name and logo (if any) belong to Canomorph Creative. Third-party libraries are used under their own licenses, and their license notices are listed in the source code repository. The diagrams, mind maps, notes and other content you create with the app belong to you, and the developer does not claim any rights to that content.</p>
+
+      <h2>5. Rules of use</h2>
       <ul>
-        <li>You may not use the app for unlawful purposes.</li>
-        <li>You may not reverse engineer the app or use its source code beyond the license.</li>
+        <li>You will use the app and the website in compliance with applicable law.</li>
+        <li>You will not create content that infringes the intellectual property, privacy or other legal rights of others.</li>
+        <li>You will not attempt to compromise the security of the app, distribute malicious software or attempt unauthorized access.</li>
+        <li>You will not use bots, crawlers or scrapers to overload the website or extract data from it. Indexing of the site by search engines is excluded from this restriction.</li>
       </ul>
-      <h2>5. Disclaimer</h2>
-      <p>The app is provided "as is", without warranties of any kind, express or implied, including fitness for a particular purpose.</p>
-      <h2>6. Limitation of liability</h2>
-      <p>To the extent permitted by law, the developer is not liable for indirect damages arising from use of the app. Back up your data regularly.</p>
-      <h2>7. Changes</h2>
-      <p>These terms may be updated from time to time. The current version is always published on this page.</p>
-      <h2>8. Governing law and jurisdiction</h2>
-      <p>These terms are governed by the laws of the Republic of Türkiye. Courts and enforcement offices of the Republic of Türkiye have jurisdiction over any dispute arising from these terms. Mandatory consumer rights under Turkish consumer legislation are not affected.</p>`,
+      <p>An open source license requires that legal and third-party rights are respected together with the source code. Use and distribution under the license are also subject to this section.</p>
+
+      <h2>6. Website content</h2>
+      <p>The information on the website is for general information only. It is not legal, technical, financial or medical advice. Content may be incomplete, inaccurate or out of date. You are responsible for any decisions you make based on it.</p>
+
+      <h2>7. Links and third-party services</h2>
+      <p>The website may contain links to GitHub and other third-party sites. The developer is not responsible for the content, privacy practices or accuracy of those sites. Links are provided for convenience and do not imply endorsement.</p>
+
+      <h2>8. Disclaimer of warranties</h2>
+      <p>To the fullest extent permitted by law, the app and the website are provided "as is" and "as available". No express or implied warranties are given, including merchantability, fitness for a particular purpose, uninterrupted or error-free operation, or the absence of data loss.</p>
+
+      <h2>9. Limitation of liability</h2>
+      <p>To the fullest extent permitted by law, Canomorph Creative and its personnel are not liable for indirect, incidental, special or consequential damages arising from the use of, or inability to use, the app or the website, including data loss, loss of profit, business interruption and third-party claims. Where mandatory law requires, in particular for damages caused by intent or gross negligence and for personal injury or death, this limitation does not apply. We recommend that you back up your data regularly.</p>
+
+      <h2>10. Trademarks</h2>
+      <p>The name "CanoMind" and related visual elements may be used by Canomorph Creative as trademarks or trade names. Unauthorized use of these marks and names is prohibited. The MIT License does not grant any trademark rights. [Add trademark registration status if applicable.]</p>
+
+      <h2>11. Termination</h2>
+      <p>If you violate these terms, your right to use the service ends. You may stop using the app at any time by uninstalling it, and you may stop using the website at any time. Copies obtained under the MIT License before termination remain governed by the terms of that license.</p>
+
+      <h2>12. Changes</h2>
+      <p>The developer may change these terms and the app from time to time. Changes are published on this page and take effect from the date of publication. Continued use of the app after changes means you accept the updated terms.</p>
+
+      <h2>13. Governing law and jurisdiction</h2>
+      <p>These terms are governed by the laws of the Republic of Türkiye. Courts and enforcement offices of the Republic of Türkiye have jurisdiction over disputes arising from or in connection with these terms. Mandatory consumer rights that apply in your country of residence are not affected. [Add the competent court or consumer arbitration committee if required.]</p>
+
+      <h2>14. General provisions</h2>
+      <p>If any provision of these terms is found invalid, the remaining provisions remain in effect. The developer's failure to enforce a right does not waive that right.</p>
+
+      <h2>15. Contact</h2>
+      <p>For questions about these terms: [Email address]</p>`,
 
     about_h: "About",
     about_html: `
-      <p>CanoMind was built to bring flowcharts, mind maps and Gantt plans together in one desktop app. Fast startup, a light footprint and working without an internet connection are our top priorities.</p>
-      <p>The app is written in TypeScript.</p>
+      <p>CanoMind was built to bring flowcharts, mind maps, notes, to-do lists and Gantt plans together in one desktop app. It works offline by default and lets you create your own original mind maps, notes and to-do lists, and share the files you prepare.</p>
+      <p>The app is released as open source under the MIT License. It is available on Windows, macOS and Linux. It is written in TypeScript.</p>
       <h2>Developer</h2>
-      <p>[Your name or team name]<br>Developed in Türkiye.<br>[Short introduction: what you do, your interests.]</p>
+      <p>Canomorph Creative<br>[Company name, if established, will be updated here.]</p>
       <h2>Contact</h2>
-      <p>Email: [address]<br>GitHub: <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>`
+      <p>Email: [Email address]<br>GitHub: <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>`
   }
 };
 

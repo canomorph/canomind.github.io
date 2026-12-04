@@ -24,6 +24,7 @@ const T = {
     hero_sub: "Akış şemaları, zihin haritaları, notlar ve Gantt planları tek bir masaüstü uygulamada. Varsayılan olarak çevrimdışı çalışır.",
     hero_cta: "İndir",
     btn_github: "GitHub'da görüntüle",
+    btn_alternativeto: "AlternativeTo.Net",
 
     f1_t: "Akış şemaları",
     f1_d: "Visio tarzı şekiller, bağlayıcılar ve hızlı düzenleme.",

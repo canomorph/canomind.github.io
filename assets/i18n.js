@@ -450,7 +450,7 @@ const T = {
       <p>This policy may be updated when necessary. Material changes will be published on this page and the "last updated" date will be revised.</p>
 
       <h2>13. Contact</h2>
-      <p>For privacy questions and requests to exercise your rights: [Email address]</p>`,
+      <p>For privacy questions and requests to exercise your rights: canomorph@outlook.com</p>`,
 
     terms_h: "Terms of Use",
     terms_html: `
@@ -506,7 +506,7 @@ const T = {
       <p>If any provision of these terms is found invalid, the remaining provisions remain in effect. The developer's failure to enforce a right does not waive that right.</p>
 
       <h2>15. Contact</h2>
-      <p>For questions about these terms: [Email address]</p>`,
+      <p>For questions about these terms: canomorph@outlook.com</p>`,
 
     about_h: "About",
     about_html: `
@@ -515,7 +515,7 @@ const T = {
       <h2>Developer</h2>
       <p>Canomorph Creative</p>
       <h2>Contact</h2>
-      <p>Email: [Email address]<br>GitHub: <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>`
+      <p>Email: canomorph@outlook.com<br>GitHub: <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>`
   }
 };
 

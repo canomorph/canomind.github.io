@@ -193,7 +193,7 @@ const T = {
       <p>Bu politika gerektiğinde güncellenebilir. Yapılan önemli değişiklikler bu sayfada yayımlanır ve sayfanın üstündeki "son güncelleme" tarihi değiştirilir.</p>
 
       <h2>13. İletişim</h2>
-      <p>Gizlilik ile ilgili sorularınız ve haklarınızı kullanma talepleriniz için: [E-posta adresi]</p>`,
+      <p>Gizlilik ile ilgili sorularınız ve haklarınızı kullanma talepleriniz için: canomorph@outlook.com</p>`,
 
     terms_h: "Hüküm ve Kullanım Koşulları",
     terms_html: `
@@ -250,7 +250,7 @@ const T = {
       <p>Bu koşullardan herhangi birinin geçersiz olması, diğer hükümlerin geçerliliğini etkilemez. Geliştirici tarafından bir hakkın kullanılmaması, bu hakkından vazgeçildiği anlamına gelmez.</p>
 
       <h2>15. İletişim</h2>
-      <p>Koşullarla ilgili sorularınız için: [E-posta adresi]</p>`,
+      <p>Koşullarla ilgili sorularınız için: canomorph@outlook.com</p>`,
 
     about_h: "Hakkında",
     about_html: `
@@ -259,7 +259,7 @@ const T = {
       <h2>Geliştirici</h2>
       <p>Canomorph Creative</p>
       <h2>İletişim</h2>
-      <p>E-posta: [E-posta adresi]<br>GitHub: <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>`
+      <p>E-posta: canomorph@outlook.com<br>GitHub: <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>`
   },
 
   en: {

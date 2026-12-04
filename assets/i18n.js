@@ -150,8 +150,8 @@ const T = {
 
     privacy_h: "Gizlilik Politikası",
     privacy_html: `
-      <p>Son güncelleme: [GG.AA.YYYY]</p>
-      <p>Bu Gizlilik Politikası; CanoMind masaüstü uygulamasını ve bu web sitesini kapsar. Geliştirici: Canomorph Creative [Ticari unvan değişirse burada güncellenecektir].</p>
+      <p>Son güncelleme: 4.12.2026</p>
+      <p>Bu Gizlilik Politikası; CanoMind masaüstü uygulamasını ve bu web sitesini kapsar. Geliştirici: Canomorph Creative</p>
 
       <h2>1. Genel ilke</h2>
       <p>CanoMind, verilerinizi sizin cihazınızda tutmak üzere tasarlanmıştır. Uygulama varsayılan olarak çevrimdışı çalışır. Hesap oluşturmanız, kayıt olmanız veya kişisel bilgi vermeniz gerekmez.</p>
@@ -162,10 +162,9 @@ const T = {
 
       <h2>3. Ağ bağlantıları</h2>
       <p>Uygulama, normal kullanımda herhangi bir sunucuya bağlanmaz. Yalnızca siz açıkça bir bağlantıyı (örneğin GitHub sayfası veya bir web adresi) açtığınızda, o sitenin kendi gizlilik politikası geçerli olur. Bu bağlantılar dışındaki hiçbir ağ isteği uygulama tarafından otomatik olarak yapılmaz.</p>
-      <p>[Uygulamada ağ bağlantısı gerektiren bir özellik (ör. güncelleme denetimi, bağlantılı paylaşım) varsa, bu özelliği, hangi veriyi gönderdiğini ve hangi sunucuya bağlandığını burada açıklayın. Yoksa bu paragrafı olduğu gibi bırakın.]</p>
-
+      
       <h2>4. Web sitesi</h2>
-      <p>Bu tanıtım sitesi statik sayfalardan oluşur. Site, geliştirici tarafından kişisel veri toplamaya yönelik bir form, hesap sistemi veya reklam içermez. Site, GitHub Pages altyapısı üzerinde barındırılmaktadır. GitHub, sunucu günlüklerinde IP adresi gibi teknik verileri kendi gizlilik politikası çerçevesinde işleyebilir. Bu konuda ayrıntılı bilgi için GitHub'ın gizlilik politikasına bakabilirsiniz.</p>
+      <p>Bu tanıtım sitesi statik sayfalardan oluşur. Site, geliştirici tarafından kişisel veri toplamaya yönelik bir form, hesap sistemi veya reklam içermez. Site, GitHub altyapısı üzerinde barındırılmaktadır. GitHub, sunucu günlüklerinde IP adresi gibi teknik verileri kendi gizlilik politikası çerçevesinde işleyebilir. Bu konuda ayrıntılı bilgi için GitHub'ın gizlilik politikasına bakabilirsiniz.</p>
       <p>Sitede dil seçeneklerinden Español, Deutsch, Français veya 中文 seçtiğinizde sayfa metinleri, Google tarafından sağlanan Google Çeviri hizmeti ile otomatik olarak çevrilir. Bu durumda sayfadaki metinler Google'a iletilir ve tercihinizi hatırlamak için tarayıcınızda "googtrans" adlı işlevsel bir çerez oluşturulur. Bu veri işleme Google'ın gizlilik politikasına tabidir. Bu sitede analitik, reklam veya izleme amaçlı çerez kullanılmamaktadır. Türkçe ve English seçeneklerinde Google ile herhangi bir bağlantı kurulmaz.</p>
 
       <h2>5. Veri paylaşımı ve üçüncü taraflar</h2>
@@ -178,27 +177,21 @@ const T = {
       <p>Uygulama tarafından geliştiriciye aktarılan bir veri olmadığı için geliştiricinin saklayacağı bir kullanıcı verisi yoktur. Oluşturduğunuz dosyaları, uygulamayı kaldırarak veya dosyaları silerek kendiniz kaldırabilirsiniz.</p>
 
       <h2>8. Çocukların gizliliği</h2>
-      <p>CanoMind, bilerek 13 yaş altındaki çocuklardan kişisel veri toplamaz. Uygulamanın kullanımı, ülkenizdeki yasal yaş sınırlarına ve veli denetimine tabi olabilir.</p>
+      <p>CanoMind kullanımı, ülkenizdeki yasal yaş sınırlarına ve veli denetimine tabi olabilir.</p>
 
       <h2>9. Türkiye: Kişisel Verilerin Korunması Kanunu (KVKK, 6698 sayılı)</h2>
-      <p>Veri sorumlusu: Canomorph Creative [Ticari unvan ve adres bilgisi]. Yukarıda açıklandığı üzere, geliştirici kullanıcılara ait kişisel verileri toplamamakta, işlememekte ve aktarmamaktadır. Buna rağmen KVKK'nın 11. maddesi kapsamındaki haklarınız saklıdır: kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, KVKK'da öngörülen şartlar çerçevesinde silinmesini veya yok edilmesini isteme, bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemler ile analiz edilmesi sonucu aleyhinize bir sonuç doğmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme. Başvurularınızı yukarıdaki iletişim adresine yazılı olarak iletebilirsiniz.</p>
+      <p>Veri sorumlusu: Canomorph Creative. Yukarıda açıklandığı üzere, geliştirici kullanıcılara ait kişisel verileri toplamamakta, işlememekte ve aktarmamaktadır. Buna rağmen KVKK'nın 11. maddesi kapsamındaki haklarınız saklıdır: kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, KVKK'da öngörülen şartlar çerçevesinde silinmesini veya yok edilmesini isteme, bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemler ile analiz edilmesi sonucu aleyhinize bir sonuç doğmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme. Başvurularınızı yukarıdaki iletişim adresine yazılı olarak iletebilirsiniz.</p>
 
-      <h2>10. Avrupa Birliği: Genel Veri Koruma Tüzüğü (GDPR)</h2>
-      <p>Avrupa Ekonomik Alanı'nda yaşıyorsanız, geliştirici kişisel veri işlemediği için GDPR kapsamında bir veri sorumlusu faaliyeti yürütmemektedir. Uygulamanın kullanımı sırasında hiçbir kişisel veri toplanmadığından, GDPR kapsamındaki erişim, düzeltme, silme, işlemeyi kısıtlama ve veri taşınabilirliği haklarının uygulanacağı bir veri işleme bulunmamaktadır. Yine de sorularınız için iletişim bölümündeki adresi kullanabilirsiniz. [Geliştirici AB'de bir temsilci atarsa veya bir veri koruma sorumlusu belirlerse, bilgilerini burada belirtin.]</p>
-
-      <h2>11. Amerika Birleşik Devletleri</h2>
-      <p>Geliştirici, Amerika Birleşik Devletleri'ndeki eyalet gizlilik yasalarının (ör. California Consumer Privacy Act) eşik koşullarını karşılayacak düzeyde kişisel veri toplamamaktadır. Bu nedenle, söz konusu yasalar kapsamında ayrıca bildirimde bulunulması gerekmemektedir. [Gelecekte ABD'de kişisel veri toplanmaya başlanırsa bu bölüm güncellenecektir.]</p>
-
-      <h2>12. Politika değişiklikleri</h2>
+      <h2>10. Politika değişiklikleri</h2>
       <p>Bu politika gerektiğinde güncellenebilir. Yapılan önemli değişiklikler bu sayfada yayımlanır ve sayfanın üstündeki "son güncelleme" tarihi değiştirilir.</p>
 
-      <h2>13. İletişim</h2>
+      <h2>11. İletişim</h2>
       <p>Gizlilik ile ilgili sorularınız ve haklarınızı kullanma talepleriniz için: canomorph@outlook.com</p>`,
 
     terms_h: "Hüküm ve Kullanım Koşulları",
     terms_html: `
-      <p>Son güncelleme: [GG.AA.YYYY]</p>
-      <p>Bu koşullar; <strong>CanoMind</strong> masaüstü uygulamasının ve bu web sitesinin kullanımını düzenler. Geliştirici: Canomorph Creative [Ticari unvan değişirse burada güncellenecektir].</p>
+      <p>Son güncelleme: 4.12.2026</p>
+      <p>Bu koşullar; <strong>CanoMind</strong> kullanımını düzenler. Geliştirici: Canomorph Creative</p>
 
       <h2>1. Kabul</h2>
       <p>CanoMind'ı indirerek, kurarak, çalıştırarak veya bu web sitesini kullanarak işbu koşulları kabul etmiş sayılırsınız. Kabul etmiyorsanız uygulamayı kullanmayın ve siteyi ziyaret etmeyin. Koşulları kabul etmeniz, kullandığınız dönemde geçerli olan sürümü kabul ettiğiniz anlamına gelir.</p>
@@ -211,14 +204,14 @@ const T = {
       <p>MIT Lisansı, uygulamanın kullanımına ilişkin bu koşulların kapsamını daraltmaz; bu koşullar ile lisans metni birlikte okunur.</p>
 
       <h2>4. Fikri mülkiyet</h2>
-      <p>CanoMind yazılımının kaynak kodu, tasarımı, arayüzü, metinleri ve "CanoMind" adı ile logosu (varsa) Canomorph Creative'e aittir. Üçüncü taraf kütüphaneler, kendi lisansları kapsamında kullanılır; bu kütüphanelerin lisans bildirimleri kaynak kodu deposunda ayrıca belirtilmiştir. Uygulama içinde oluşturduğunuz diyagramlar, zihin haritaları, notlar ve diğer içerikler size aittir. Geliştirici bu içerikler üzerinde herhangi bir hak talep etmez.</p>
+      <p>CanoMind yazılımının kaynak kodu, tasarımı, arayüzü, metinleri ve "CanoMind" adı ile logosu Canomorph Creative'e aittir. Üçüncü taraf kütüphaneler, kendi lisansları kapsamında kullanılır; bu kütüphanelerin lisans bildirimleri kaynak kodu deposunda ayrıca belirtilmiştir. Uygulama içinde oluşturduğunuz diyagramlar, zihin haritaları, notlar ve diğer içerikler size aittir. Geliştirici bu içerikler üzerinde herhangi bir hak talep etmez.</p>
 
       <h2>5. Kullanım kuralları</h2>
       <ul>
-        <li>Uygulamayı ve web sitesini yürürlükteki yasalara uygun şekilde kullanacaksınız.</li>
-        <li>Başkalarının fikri mülkiyet haklarını, gizliliğini veya diğer yasal haklarını ihlal edecek içerik oluşturmayacaksınız.</li>
+        <li>Uygulamayı ve web sitesini yürürlükteki yasalara uygun şekilde kullanmayınız.</li>
+        <li>Başkalarının fikri mülkiyet haklarını, gizliliğini veya diğer yasal haklarını ihlal edecek içerik oluşturmayınız.</li>
         <li>Uygulamanın güvenliğini bozmaya, kötü amaçlı yazılım dağıtmaya veya yetkisiz erişim denemelerinde bulunmaya çalışmayacaksınız.</li>
-        <li>Web sitesinin işleyişini engelleyen, aşırı yük bindiren veya veri toplamaya yönelik otomatik araçlar (robot, tarayıcı, kazıyıcı) kullanmayacaksınız. Arama motorlarının sitenin içeriğini dizinlemesi bu maddenin dışındadır.</li>
+        <li>Web sitesinin işleyişini engelleyen, aşırı yük bindiren veya veri toplamaya yönelik otomatik araçlar (robot, tarayıcı, kazıyıcı) kullanmayınız. Arama motorlarının sitenin içeriğini dizinlemesi bu maddenin dışındadır.</li>
       </ul>
       <p>Açık kaynak lisansı, kaynak koduyla birlikte yasal ve üçüncü taraf haklarına saygı gösterilmesini gerektirir. Lisans kapsamındaki kullanım ve dağıtım, bu bölümdeki kurallara tabidir.</p>
 
@@ -232,10 +225,10 @@ const T = {
       <p>Yasaların izin verdiği azami ölçüde; uygulama ve web sitesi "olduğu gibi" ve "mevcut hâliyle" sunulur. Ticari elverişlilik, belirli bir amaca uygunluk, kesintisiz veya hatasız çalışma ya da veri kaybı olmayacağına dair açık veya zımni hiçbir garanti verilmez.</p>
 
       <h2>9. Sorumluluğun sınırlandırılması</h2>
-      <p>Yasaların izin verdiği azami ölçüde; Canomorph Creative ve çalışanları, uygulamanın veya web sitesinin kullanımından ya da kullanılamamasından doğan dolaylı, tesadüfi, özel veya sonuç olarak ortaya çıkan zararlardan (veri kaybı, kâr kaybı, iş kesintisi, üçüncü kişi talepleri dâhil) sorumlu tutulamaz. Yasaların zorunlu kıldığı hâllerde, özellikle kasten veya ağır kusurdan doğan zararlar ile kişisel yaralanma veya ölüm hâllerinde bu sınırlama uygulanmaz. Verilerinizi düzenli olarak yedeklemeniz önerilir.</p>
+      <p>Yasaların izin verdiği azami ölçüde; Canomorph Creative ve çalışanları, uygulamanın veya web sitesinin kullanımından ya da kullanılamamasından doğan dolaylı, tesadüfi, özel veya sonuç olarak ortaya çıkan zararlardan (veri kaybı, kâr kaybı, iş kesintisi, üçüncü kişi talepleri dâhil) sorumlu tutulamaz. Verilerinizi düzenli olarak yedeklemeniz önerilir.</p>
 
       <h2>10. Ticari markalar</h2>
-      <p>"CanoMind" adı ve ilgili görseller, Canomorph Creative'in ticari markası veya ticari adı olarak kullanılabilir. Bu marka ve adların izinsiz kullanımı yasaktır. MIT Lisansı, marka haklarına ilişkin bir lisans vermez. [Marka tescil durumu varsa buraya yazın.]</p>
+      <p>"CanoMind" adı ve ilgili görseller, Canomorph Creative'in ticari markası veya ticari adı olarak kullanılabilir. Bu marka ve adların izinsiz kullanımı yasaktır. MIT Lisansı, marka haklarına ilişkin bir lisans vermez. </p>
 
       <h2>11. Fesih</h2>
       <p>Bu koşulları ihlal etmeniz hâlinde, kullanım hakkınız sona erer. Uygulamayı kaldırarak ve web sitesini kullanmayı bırakarak istediğiniz zaman kullanımı sonlandırabilirsiniz. MIT Lisansı kapsamında daha önce alınmış kopyalar, lisansın kendi koşulları çerçevesinde geçerliliğini sürdürür.</p>
@@ -244,7 +237,7 @@ const T = {
       <p>Geliştirici bu koşulları ve uygulamayı zaman zaman değiştirebilir. Değişiklikler bu sayfada yayımlanır ve yayım tarihinden itibaren geçerli olur. Değişikliklerden sonra uygulamayı kullanmaya devam etmeniz, güncel koşulları kabul ettiğiniz anlamına gelir.</p>
 
       <h2>13. Uygulanacak hukuk ve yetki</h2>
-      <p>Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Bu koşullardan doğan veya bunlarla bağlantılı uyuşmazlıklarda Türkiye Cumhuriyeti mahkemeleri ve icra daireleri yetkilidir. Tüketici olarak sahip olduğunuz, Türkiye'de veya bulunduğunuz ülkede zorunlu olarak uygulanacak hakların saklı olduğunu kabul edersiniz. [Mahkeme veya tüketici hakem heyeti bilgisi gerekiyorsa buraya yazın.]</p>
+      <p>Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Bu koşullardan doğan veya bunlarla bağlantılı uyuşmazlıklarda Türkiye Cumhuriyeti mahkemeleri ve icra daireleri yetkilidir. Tüketici olarak sahip olduğunuz, Türkiye'de veya bulunduğunuz ülkede zorunlu olarak uygulanacak hakların saklı olduğunu kabul edersiniz.</p>
 
       <h2>14. Genel hükümler</h2>
       <p>Bu koşullardan herhangi birinin geçersiz olması, diğer hükümlerin geçerliliğini etkilemez. Geliştirici tarafından bir hakkın kullanılmaması, bu hakkından vazgeçildiği anlamına gelmez.</p>
@@ -407,8 +400,8 @@ const T = {
 
     privacy_h: "Privacy Policy",
     privacy_html: `
-      <p>Last updated: [DD.MM.YYYY]</p>
-      <p>This Privacy Policy covers the CanoMind desktop application and this website. Developer: Canomorph Creative [will be updated if the legal name changes].</p>
+      <p>Last updated: 4.12.2026</p>
+      <p>This Privacy Policy covers the CanoMind desktop application and this website. Developer: Canomorph Creative </p>
 
       <h2>1. General principle</h2>
       <p>CanoMind is designed to keep your data on your device. The app works offline by default. You do not need to create an account, register or provide personal information.</p>
@@ -419,10 +412,9 @@ const T = {
 
       <h2>3. Network connections</h2>
       <p>In normal use, the app does not connect to any server. Only when you explicitly open a link (for example, the GitHub page or a web address) does that website's own privacy policy apply. The app makes no other network requests automatically.</p>
-      <p>[If the app includes a feature that requires a network connection (for example, an update check or a shareable link), describe the feature here, the data it sends and the server it connects to. If there is no such feature, leave this paragraph as it is.]</p>
-
+     
       <h2>4. Website</h2>
-      <p>This promotional website consists of static pages. It does not contain forms that collect personal data, accounts or advertising. The site is hosted on GitHub Pages. GitHub may process technical data such as IP addresses in its server logs under its own privacy policy, which you can review on GitHub's website.</p>
+      <p>This promotional website consists of static pages. It does not contain forms that collect personal data, accounts or advertising. The site is hosted on GitHub. GitHub may process technical data such as IP addresses in its server logs under its own privacy policy, which you can review on GitHub's website.</p>
       <p>When you select Español, Deutsch, Français or 中文 on this site, page text is automatically translated by Google Translate. In that case, the text on the page is sent to Google, and a functional cookie named "googtrans" is set in your browser to remember your choice. This processing is subject to Google's privacy policy. This website does not use analytics, advertising or tracking cookies. Selecting Türkçe or English does not establish any connection with Google.</p>
 
       <h2>5. Sharing and third parties</h2>
@@ -435,27 +427,21 @@ const T = {
       <p>Because the app does not transfer user data to the developer, the developer holds no user data to retain. You can delete the files you create yourself, or remove the application.</p>
 
       <h2>8. Children's privacy</h2>
-      <p>CanoMind does not knowingly collect personal data from children under 13. Use of the app may be subject to age limits and parental supervision under the laws of your country.</p>
+      <p>CanoMind may be subject to age limits and parental supervision under the laws of your country.</p>
 
       <h2>9. Türkiye: Law No. 6698 on the Protection of Personal Data (KVKK)</h2>
-      <p>Data controller: Canomorph Creative [Legal name and address]. As described above, the developer does not collect, process or transfer personal data of users. Nevertheless, your rights under Article 11 of KVKK remain in effect: to learn whether your personal data is processed, to request information if it is, to learn the purpose of processing and whether it is used accordingly, to know the third parties to whom it is transferred domestically or abroad, to request correction if it is incomplete or inaccurate, to request deletion or destruction under the conditions set out in KVKK, to request that third parties to whom the data was transferred be notified of such corrections or deletions, to object to a result arising against you from analysis of data exclusively by automated systems, and to claim compensation for damages suffered due to unlawful processing. You may submit your requests in writing to the contact address below.</p>
+      <p>Data controller: Canomorph Creative. As described above, the developer does not collect, process or transfer personal data of users. Nevertheless, your rights under Article 11 of KVKK remain in effect: to learn whether your personal data is processed, to request information if it is, to learn the purpose of processing and whether it is used accordingly, to know the third parties to whom it is transferred domestically or abroad, to request correction if it is incomplete or inaccurate, to request deletion or destruction under the conditions set out in KVKK, to request that third parties to whom the data was transferred be notified of such corrections or deletions, to object to a result arising against you from analysis of data exclusively by automated systems, and to claim compensation for damages suffered due to unlawful processing. You may submit your requests in writing to the contact address below.</p>
 
-      <h2>10. European Union: General Data Protection Regulation (GDPR)</h2>
-      <p>If you are located in the European Economic Area, the developer does not carry out data controller activities under the GDPR, since no personal data is processed through the app or website. Because no personal data is collected, there are no processing activities to which the access, rectification, erasure, restriction and portability rights would apply. You may still use the contact address below for questions. [If the developer appoints an EU representative or a data protection officer, add their details here.]</p>
-
-      <h2>11. United States</h2>
-      <p>The developer does not collect personal information in amounts that meet the thresholds of US state privacy laws (for example, the California Consumer Privacy Act), so no additional disclosures under those laws currently apply. [If personal information collection begins in the future, this section will be updated.]</p>
-
-      <h2>12. Changes to this policy</h2>
+      <h2>10. Changes to this policy</h2>
       <p>This policy may be updated when necessary. Material changes will be published on this page and the "last updated" date will be revised.</p>
 
-      <h2>13. Contact</h2>
+      <h2>11. Contact</h2>
       <p>For privacy questions and requests to exercise your rights: canomorph@outlook.com</p>`,
 
     terms_h: "Terms of Use",
     terms_html: `
-      <p>Last updated: [DD.MM.YYYY]</p>
-      <p>These terms govern the use of the <strong>CanoMind</strong> desktop application and this website. Developer: Canomorph Creative [will be updated if the legal name changes].</p>
+      <p>Last updated: 4.12.2026</p>
+      <p>These terms govern the use of the <strong>CanoMind</strong> desktop application and this website. Developer: Canomorph Creative</p>
 
       <h2>1. Acceptance</h2>
       <p>By downloading, installing, running or using CanoMind, or by using this website, you agree to these terms. If you do not agree, do not use the app and do not visit the website. Accepting these terms means accepting the version in effect when you use the app or website.</p>
@@ -491,7 +477,7 @@ const T = {
       <p>To the fullest extent permitted by law, Canomorph Creative and its personnel are not liable for indirect, incidental, special or consequential damages arising from the use of, or inability to use, the app or the website, including data loss, loss of profit, business interruption and third-party claims. Where mandatory law requires, in particular for damages caused by intent or gross negligence and for personal injury or death, this limitation does not apply. We recommend that you back up your data regularly.</p>
 
       <h2>10. Trademarks</h2>
-      <p>The name "CanoMind" and related visual elements may be used by Canomorph Creative as trademarks or trade names. Unauthorized use of these marks and names is prohibited. The MIT License does not grant any trademark rights. [Add trademark registration status if applicable.]</p>
+      <p>The name "CanoMind" and related visual elements may be used by Canomorph Creative as trademarks or trade names. Unauthorized use of these marks and names is prohibited. The MIT License does not grant any trademark rights.</p>
 
       <h2>11. Termination</h2>
       <p>If you violate these terms, your right to use the service ends. You may stop using the app at any time by uninstalling it, and you may stop using the website at any time. Copies obtained under the MIT License before termination remain governed by the terms of that license.</p>
@@ -500,7 +486,7 @@ const T = {
       <p>The developer may change these terms and the app from time to time. Changes are published on this page and take effect from the date of publication. Continued use of the app after changes means you accept the updated terms.</p>
 
       <h2>13. Governing law and jurisdiction</h2>
-      <p>These terms are governed by the laws of the Republic of Türkiye. Courts and enforcement offices of the Republic of Türkiye have jurisdiction over disputes arising from or in connection with these terms. Mandatory consumer rights that apply in your country of residence are not affected. [Add the competent court or consumer arbitration committee if required.]</p>
+      <p>These terms are governed by the laws of the Republic of Türkiye. Courts and enforcement offices of the Republic of Türkiye have jurisdiction over disputes arising from or in connection with these terms. Mandatory consumer rights that apply in your country of residence are not affected.</p>
 
       <h2>14. General provisions</h2>
       <p>If any provision of these terms is found invalid, the remaining provisions remain in effect. The developer's failure to enforce a right does not waive that right.</p>

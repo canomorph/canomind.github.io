@@ -66,7 +66,7 @@ const T = {
     req_ram: "Tüm platformlarda minimum 4 GB RAM",
 
     download_title: "Hemen indirin",
-    download_sub: ,
+    download_sub: "",
     dl_win: "Windows için indir",
     dl_mac: "macOS için indir",
     dl_linux: "Linux için indir",
